@@ -91,6 +91,8 @@ h1 em { font-style: italic; color: var(--accent); }
 .badge b { display: block; font-size: 16px; line-height: 1.15; font-weight: 600; }
 .badge span { display: block; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75; }
 .badge[aria-disabled="true"] { opacity: 0.55; pointer-events: none; }
+.badges { display: flex; flex-wrap: wrap; gap: 12px; }
+.final .badges { justify-content: center; }
 
 /* ---------- hero poster demo ---------- */
 .demo { position: relative; }

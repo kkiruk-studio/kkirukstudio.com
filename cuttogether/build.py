@@ -12,8 +12,10 @@ ROOT = pathlib.Path(__file__).parent
 # canonical/hreflang point at the live Pages URL until it is.
 BASE_URL = "https://www.kkirukstudio.com/cuttogether/"
 APP_STORE_URL = "https://apps.apple.com/app/id6802893677"
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.app.kkiruk.cuttogether"
 
 APPLE_SVG = '<svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>'
+PLAY_SVG = '<svg viewBox="0 0 512 512" aria-hidden="true"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>'
 
 LANG_LABELS = [("", "EN"), ("ko/", "한국어"), ("ja/", "日本語"), ("zh-hant/", "繁體"), ("zh-hans/", "简体")]
 
@@ -27,7 +29,7 @@ LOCALES = {
         "kicker": "ON-DEVICE SCRAPBOOK POSTERS",
         "h1": "Bring your travel photos<br>together, <em>person by person</em>.",
         "lede": "CutTogether finds everyone in the photos you pick, cuts them out as stickers, and lays them onto a single scrapbook poster. The cut-outs are automatic; you choose where to place them.",
-        "badge_small": "Download on the", "badge_big": "App Store",
+        "badge_small": "Download on the", "badge_big": "App Store", "play_small": "Get it on",
         "note": "IPHONE &amp; IPAD · NO ACCOUNT · YOUR PHOTOS NEVER LEAVE YOUR PHONE",
         "chips": ["Automatic cut-outs", "Die-cut sticker edges", "Masking tape", "PNG export"],
         "caption": "august 2026",
@@ -68,7 +70,7 @@ LOCALES = {
         "kicker": "온디바이스 스크랩북 포스터",
         "h1": "여행 사진 속<br><em>사람들</em>을 한 장에.",
         "lede": "고른 사진에서 인물을 전부 찾아 스티커처럼 오려내고, 한 장의 스크랩북 포스터에 올려줍니다. 인물은 자동으로 오려주니, 원하는 위치에 배치해 보세요.",
-        "badge_small": "다운로드하기", "badge_big": "App Store",
+        "badge_small": "다운로드하기", "badge_big": "App Store", "play_small": "다운로드하기",
         "note": "iPHONE &amp; iPAD · 계정 없음 · 사진은 기기 밖으로 나가지 않음",
         "chips": ["자동 누끼", "다이컷 스티커 테두리", "마스킹테이프", "PNG 내보내기"],
         "caption": "2026년 8월",
@@ -109,7 +111,7 @@ LOCALES = {
         "kicker": "オンデバイスのスクラップブック",
         "h1": "旅の写真から、<br>みんなを<em>1枚に。</em>",
         "lede": "選んだ写真から全員を見つけてステッカーのように切り抜き、1枚のスクラップブックポスターに並べます。切り抜きは自動でできるので、好きな位置に並べてみてください。",
-        "badge_small": "ダウンロード", "badge_big": "App Store",
+        "badge_small": "ダウンロード", "badge_big": "App Store", "play_small": "ダウンロード",
         "note": "iPHONE ＆ iPAD · アカウント不要 · 写真は端末の外に出ません",
         "chips": ["自動切り抜き", "ダイカット風の枠", "マスキングテープ", "PNG 書き出し"],
         "caption": "2026年8月",
@@ -150,7 +152,7 @@ LOCALES = {
         "kicker": "裝置端剪貼簿海報",
         "h1": "把旅行照片裡的<em>大家</em><br>拼成一張海報。",
         "lede": "從你挑的照片中找出每個人，像貼紙一樣剪下來，排進同一張剪貼簿海報。人物會自動去背，再依照喜好調整位置。",
-        "badge_small": "立即下載", "badge_big": "App Store",
+        "badge_small": "立即下載", "badge_big": "App Store", "play_small": "立即下載",
         "note": "iPHONE ＆ iPAD · 免帳號 · 照片不會離開手機",
         "chips": ["自動去背", "模切貼紙外框", "紙膠帶", "PNG 匯出"],
         "caption": "2026年8月",
@@ -191,7 +193,7 @@ LOCALES = {
         "kicker": "设备端剪贴板海报",
         "h1": "把旅行照片里的<em>大家</em><br>拼成一张海报。",
         "lede": "从你挑的照片中找出每个人，像贴纸一样剪切来，排进同一张剪贴板海报。人物会自动去背，再依照喜好调整位置。",
-        "badge_small": "立即下载", "badge_big": "App Store",
+        "badge_small": "立即下载", "badge_big": "App Store", "play_small": "立即下载",
         "note": "iPHONE ＆ iPAD · 免账号 · 照片不会离开手机",
         "chips": ["自动去背", "模切贴纸外框", "纸胶带", "PNG 导出"],
         "caption": "2026年8月",
@@ -233,6 +235,14 @@ def badge(loc):
         f'<a class="badge" href="{href}"{disabled}>{APPLE_SVG}'
         f'<span class="txt"><span>{loc["badge_small"]}</span><b>{loc["badge_big"]}</b></span></a>'
     )
+
+
+def badges(loc):
+    play = (
+        f'<a class="badge" href="{PLAY_URL}">{PLAY_SVG}'
+        f'<span class="txt"><span>{loc["play_small"]}</span><b>Google Play</b></span></a>'
+    )
+    return f'<div class="badges">{badge(loc)}{play}</div>'
 
 
 def render(code, loc):
@@ -302,7 +312,7 @@ def render(code, loc):
       <div class="kicker">{loc['kicker']}</div>
       <h1>{loc['h1']}</h1>
       <p class="lede">{loc['lede']}</p>
-      {badge(loc)}
+      {badges(loc)}
       <div class="note">{loc['note']}</div>
       <div class="chips">
           {chips}
@@ -354,7 +364,7 @@ def render(code, loc):
   <section class="wrap final">
     <h2>{loc['final_h2']}</h2>
     <p>{loc['final_lede']}</p>
-    {badge(loc)}
+    {badges(loc)}
   </section>
 </main>
 

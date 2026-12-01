@@ -8,7 +8,15 @@ import pathlib
 ROOT = pathlib.Path(__file__).parent
 BASE_URL = "https://www.kkirukstudio.com/quote2048/"
 APP_STORE_URL = "https://apps.apple.com/app/id6788598686"
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.game.kkiruk.quote2048"
 LANG_LABELS = [("", "EN"), ("ko/", "한국어"), ("ja/", "日本語"), ("zh-hans/", "简体"), ("zh-hant/", "繁體")]
+
+
+def play_cta(o):
+    """App Store 버튼 문구와 짝을 맞춘 Google Play 버튼 문구."""
+    if o["cta"] == "Download on the App Store":
+        return "Get it on Google Play"
+    return o["cta"].replace("App Store", "Google Play")
 
 L = {
  "en": dict(play_web="Play today's quote puzzle free in your browser", demo_tap="Tap to play", demo_hint="swipe or arrow keys", demo_toast="It goes much further in the app — free on the App Store.", dir="", lang="en", fontlink="""<link rel="preconnect" href="https://fonts.gstatic.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">""", serif="\'Instrument Serif\',Georgia,serif",
@@ -170,7 +178,7 @@ def render(key):
 <link rel="apple-touch-icon" href="{rel}assets/icon-180.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 {o.get("fontlink","")}
-<link rel="stylesheet" href="{rel}assets/style.css?v=3">
+<link rel="stylesheet" href="{rel}assets/style.css?v=4">
 <style>:root{{--serif:{o.get("serif","Georgia,serif")}}}</style>
 <script defer src="/ga.js"></script>
 </head>
@@ -208,7 +216,7 @@ def render(key):
 
   <p class="tease collect">{o['collect']}</p>
 
-  <p class="cta"><a href="{APP_STORE_URL}">{o['cta']}</a></p>
+  <p class="cta"><a href="{APP_STORE_URL}">{o['cta']}</a> <a href="{PLAY_URL}">{play_cta(o)}</a></p>
   <p class="note">{o['note']}</p>
 </main>
 

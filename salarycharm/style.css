@@ -209,6 +209,8 @@ section{ padding:74px 0; border-bottom:1px solid var(--paperDeep); }
 .final h2{ font-family:var(--serif); font-size:clamp(26px,3.6vw,40px); line-height:1.3; font-weight:700; }
 .final .sub{ color:var(--inkSoft); margin-top:14px; font-size:16px; }
 .final .btn{ margin-top:28px; }
+.final .cta-row{ margin-top:28px; display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+.final .cta-row .btn{ margin-top:0; }
 
 /* footer */
 .foot{ background:var(--ink); color:#cbb89a; padding:40px 0 56px; font-size:13.5px; }
