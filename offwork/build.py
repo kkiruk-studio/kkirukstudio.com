@@ -5,7 +5,7 @@ from pathlib import Path
 # 배포 정본은 스튜디오 사이트 repo(~/kkirukstudio-site/offwork)다.
 # 이 폴더는 원본 소스이며, 수정 후 사이트 repo로 복사해 재생성·push 한다.
 BASE_URL = "https://www.kkirukstudio.com/offwork"
-APP_STORE_URL = ""  # 심사 승인 후 채운다
+APP_STORE_URL = "https://apps.apple.com/app/id6802657786"
 CONTACT = "kkirukstudio.help@gmail.com"
 PRIVACY = "https://www.kkirukstudio.com/legal/privacy/"
 TERMS = "https://www.kkirukstudio.com/legal/terms/"
@@ -19,7 +19,7 @@ L = {
         "hero_kicker": "OFFWORK · 공감받는 직장인 커뮤니티",
         "h1": ["퇴근하고 내려놓는,", "공감받는 직장인", "커뮤니티"],
         "lead": "오늘 있었던 일을 쓰고, 어떤 반응을 받고 싶은지 선택지를 정하세요. 다른 직장인들은 자유 댓글 대신 투표로 생각을 나눠요.",
-        "cta_main": "App Store에서 곧 만나요", "cta_sub": "무엇이 다른지 보기",
+        "cta_main": "App Store에서 다운로드", "cta_sub": "무엇이 다른지 보기",
         "demo_body": "팀장이 오늘 또 내가 만든 자료를 자기가 한 것처럼 보고했다. 이제 진짜 열심히 하고 싶지가 않다.",
         "demo_meta": "익명의 직장인 · 2시간 전", "demo_kicker": "어떻게 할까?",
         "demo_q": "이 상황에서 당신이라면?",
@@ -60,7 +60,7 @@ L = {
         "hero_kicker": "OFFWORK · A WORK COMMUNITY THAT GETS YOU",
         "h1": ["Clock out,", "put it down.", "Anonymously."],
         "lead": "Share what happened at work and choose the responses you'd like to hear. Other people vote on those options instead of leaving comments.",
-        "cta_main": "Coming to the App Store", "cta_sub": "See what's different",
+        "cta_main": "Download on the App Store", "cta_sub": "See what's different",
         "demo_body": "My manager presented my work as his own again today. I don't feel like trying anymore.",
         "demo_meta": "Anonymous coworker · 2 hours ago", "demo_kicker": "What should I do?",
         "demo_q": "What would you do?",
