@@ -3,3 +3,5 @@
 .product-facts p{font-size:1rem;line-height:1.8;max-width:75ch;margin:0 0 1.5rem;color:inherit}
 .product-facts dl{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;margin:0;font-size:1rem;line-height:1.7}
 .product-facts dt{font-weight:600}.product-facts dd{margin:0}.product-facts a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+/* 홈 스튜디오 소개: 검색·스크린리더용으로 남기고 화면에서만 숨김 */
+.product-facts.studio-intro{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

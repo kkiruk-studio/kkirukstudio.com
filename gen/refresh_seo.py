@@ -115,7 +115,7 @@ def main():
         html = p.read_text(encoding='utf-8')
         html = re.sub(r'<title>.*?</title>', '<title>' + escape(title) + '</title>', html, count=1)
         html = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="' + escape(description, quote=True) + '">', html, count=1)
-        intro = f'<!-- studio-intro:begin --><section class="product-facts"><h2>{escape(title)}</h2><p>{escape(description)}</p></section><!-- studio-intro:end -->\n'
+        intro = f'<!-- studio-intro:begin --><section class="product-facts studio-intro"><h2>{escape(title)}</h2><p>{escape(description)}</p></section><!-- studio-intro:end -->\n'
         html = re.sub(r'<!-- studio-intro:begin -->.*?<!-- studio-intro:end -->\n?', '', html, flags=re.S)
         pos = html.index('<footer')
         html = html[:pos] + intro + html[pos:]
