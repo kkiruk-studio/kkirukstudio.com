@@ -23,7 +23,7 @@ SUMMARIES = {
  'cats-pop': ('고양이는 정말 팡팡', '같은 고양이를 합쳐 더 큰 고양이를 만드는 고양이 합치기 퍼즐 게임입니다.', 'Cats are Cute: Pop Time! is a puzzle game where matching cats merge into bigger cats.'),
  'locallink': ('로컬링크', '장소 이름을 현지 문자 검색어로 바꾸고 현지 지도 앱으로 연결해 주는 여행 앱입니다.', 'Local Link converts place names into local-script search terms and opens them in local map apps.'),
  'runnote': ('RunNote', 'Apple Watch의 러닝 기록에 컨디션과 메모를 더하고 운동 후 AI 코칭을 받는 러닝 기록장입니다.', 'RunNote adds notes and how you felt to Apple Watch running records, with AI coaching after your run.'),
- 'deskbreath': ('DeskBreath', '책상에서 호흡 운동과 스트레칭을 할 수 있도록 돕는 iPhone·Mac 앱입니다.', 'DeskBreath helps you take breathing and stretching breaks at your desk on iPhone and Mac.'),
+ 'deskbreath': ('DeskBreath', '책상에서 호흡 운동과 스트레칭을 할 수 있도록 돕는 iPhone·Mac·Android 앱입니다.', 'DeskBreath helps you take breathing and stretching breaks at your desk on iPhone, Mac and Android.'),
  'tetsulog': ('테츠로그', '일본 철도역 방문과 탑승 기록을 지도에 남기는 철도 여행 기록 앱입니다.', 'Tetsulog records visits to Japanese railway stations and tracks the lines you have ridden on a map.'),
  'raillog': ('레일로그', '한국 철도역 방문과 탑승 노선을 지도와 스탬프북에 기록하는 철도 여행 앱입니다.', 'Raillog records visits to Korean railway stations and the lines you have ridden, using a map and stamp book.'),
  'nyc-subway-log': ('NYC Subway Log', '뉴욕 지하철역 방문과 탑승 기록을 남기는 지하철 여행 앱입니다.', 'NYC Subway Log tracks the New York subway stations you have visited and the lines you have ridden.'),
@@ -33,7 +33,7 @@ SUMMARIES = {
  'salarycharm': ('직장인 부적', '출근길과 회사생활에 웃음과 응원을 전하는 부적을 받는 앱입니다.', 'Salary Charm offers playful charms and encouragement for everyday working life.'),
  'newsmaker': ('속보메이커', '헤드라인에 테마와 폰트를 입혀 공유용 속보 짤 이미지를 만드는 앱입니다.', 'NewsMaker turns a headline into a shareable breaking-news meme with themes and fonts.'),
  'everykeep': ('everykeep', '필터 교체, 청소 주기, 보증기간 등 잊기 쉬운 물건 관리 일정을 기록하고 알림을 받는 앱입니다.', 'everykeep tracks home maintenance such as filter replacements, cleaning cycles and warranties, and reminds you when upkeep is due.'),
- 'cuttogether': ('CutTogether', '사진 속 사람을 iPhone 안에서 오려내 한 장의 스크랩북 포스터로 모으는 사진 콜라주 앱입니다. 계정이나 사진 업로드가 필요하지 않습니다.', 'CutTogether cuts people out of photos on your iPhone and gathers them into a scrapbook poster, without an account or photo uploads.'),
+ 'cuttogether': ('CutTogether', '사진 속 사람을 기기 안에서 오려내 한 장의 스크랩북 포스터로 모으는 사진 콜라주 앱입니다. 계정이나 사진 업로드가 필요하지 않습니다.', 'CutTogether cuts people out of photos on your device and gathers them into a scrapbook poster, without an account or photo uploads.'),
  'capbox': ('CapBox', '스크린샷을 한 장씩 넘기며 폴더로 정리하고, 필요 없는 건 휴지통으로 지우며, 사진 속 글자로 검색하는 iPhone 앱입니다. 모든 처리는 기기 안에서 이루어지며 무료이고 인앱결제가 없습니다.', 'CapBox is an iPhone app that sorts screenshots into folders one swipe at a time, clears the ones you do not need to the trash, and searches the text inside your photos. Everything runs on-device, it is free and has no in-app purchases.'),
 }
 LABELS = {
