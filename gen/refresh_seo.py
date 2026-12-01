@@ -104,11 +104,11 @@ def main():
             save(p, html)
             total += 1
     homes = {
-        'index.html': ('끼룩 스튜디오 — iPhone 앱과 고양이 게임', '끼룩 스튜디오(kkiruk studio)는 서울의 1인 앱·게임 개발 스튜디오입니다. 날씨 비교 앱 어제보다, Apple Watch 음성 메모 Talk Memo, 영상 북마크 Pinclip, 고양이는 정말 귀여워 등 일상 앱과 게임을 만듭니다.'),
-        'en.html': ('kkiruk studio — iPhone apps and cat games', 'kkiruk studio is an independent, one-person app and game studio in Seoul. Its products include Than Yesterday for weather comparisons, Talk Memo for Apple Watch voice notes, Pinclip for video bookmarks, and Cats are Cute.'),
-        'ja.html': ('kkiruk studio — iPhoneアプリとねこゲーム', 'kkiruk studioは、ソウルでひとりでアプリとゲームを開発するスタジオです。天気を昨日と比較する「昨日より」、Apple Watchの音声メモ「Talk Memo」、動画ブックマーク「Pinclip」、ゲーム「ねこはほんとかわいい」などを制作しています。'),
-        'zh-hans.html': ('kkiruk studio — iPhone 应用与猫咪游戏', 'kkiruk studio 是位于首尔的独立个人应用与游戏工作室，作品包括比较今日与昨日天气的「比昨天」、Apple Watch 语音笔记 Talk Memo、视频书签 Pinclip 和游戏「猫真的很可爱」。'),
-        'zh-hant.html': ('kkiruk studio — iPhone App 與貓咪遊戲', 'kkiruk studio 是位於首爾的獨立個人 App 與遊戲工作室，作品包括比較今日與昨日天氣的「比昨天」、Apple Watch 語音筆記 Talk Memo、影片書籤 Pinclip 和遊戲「貓咪真的很可愛」。'),
+        'index.html': ('끼룩 스튜디오 — 일상 앱과 고양이 게임', '끼룩 스튜디오(kkiruk studio)는 서울의 1인 앱·게임 개발 스튜디오입니다. 날씨 비교 앱 어제보다, Apple Watch 음성 메모 Talk Memo, 영상 북마크 Pinclip, 고양이는 정말 귀여워 등 일상 앱과 게임을 만듭니다.'),
+        'en.html': ('kkiruk studio — everyday apps and cat games', 'kkiruk studio is an independent, one-person app and game studio in Seoul. Its products include Than Yesterday for weather comparisons, Talk Memo for Apple Watch voice notes, Pinclip for video bookmarks, and Cats are Cute.'),
+        'ja.html': ('kkiruk studio — 毎日のアプリとねこゲーム', 'kkiruk studioは、ソウルでひとりでアプリとゲームを開発するスタジオです。天気を昨日と比較する「昨日より」、Apple Watchの音声メモ「Talk Memo」、動画ブックマーク「Pinclip」、ゲーム「ねこはほんとかわいい」などを制作しています。'),
+        'zh-hans.html': ('kkiruk studio — 日常应用与猫咪游戏', 'kkiruk studio 是位于首尔的独立个人应用与游戏工作室，作品包括比较今日与昨日天气的「比昨天」、Apple Watch 语音笔记 Talk Memo、视频书签 Pinclip 和游戏「猫真的很可爱」。'),
+        'zh-hant.html': ('kkiruk studio — 日常 App 與貓咪遊戲', 'kkiruk studio 是位於首爾的獨立個人 App 與遊戲工作室，作品包括比較今日與昨日天氣的「比昨天」、Apple Watch 語音筆記 Talk Memo、影片書籤 Pinclip 和遊戲「貓咪真的很可愛」。'),
     }
     for filename, (title, description) in homes.items():
         p = ROOT / filename
