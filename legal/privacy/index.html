@@ -91,7 +91,7 @@
 
   <!-- 한국어 -->
   <div id="lang-ko" style="display:none;">
-    <p class="meta">시행일: 2026년 10월 27일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
+    <p class="meta">시행일: 2026년 12월 6일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
     <p class="intro">kkiruk studio(이하 "당사")는 아래 앱들을 운영하며, 이용자의 개인정보를 소중히 다룹니다. 본 방침은 아래 앱 모두에 적용됩니다.</p>
     <p class="tab-label">앱별로 보기</p>
     <div class="app-tabs">
@@ -103,6 +103,8 @@
       <button data-filter="talkmemo" onclick="filterApp('talkmemo')">Talk Memo</button>
       <button data-filter="honestcamera" onclick="filterApp('honestcamera')">Honest Camera</button>
       <button data-filter="cuttogether" onclick="filterApp('cuttogether')">CutTogether</button>
+      <button data-filter="newsmaker" onclick="filterApp('newsmaker')">속보메이커</button>
+      <button data-filter="capbox" onclick="filterApp('capbox')">CapBox</button>
       <button data-filter="findlocal" onclick="filterApp('findlocal')">Local Link</button>
       <button data-filter="palette2048" onclick="filterApp('palette2048')">Palette</button>
       <button data-filter="song2048" onclick="filterApp('song2048')">Song 2048</button>
@@ -159,6 +161,25 @@
         <p>사진은 iOS 시스템 사진 선택기를 통해 이용자가 직접 고른 것만 앱에 전달되며, 앱이 사진 보관함 전체를 열람하지 않습니다. 인물·사물 인식과 배경 제거는 Apple Vision 프레임워크로 기기 안에서만 수행되고, 사진과 잘라낸 이미지는 기기 밖으로 전송되지 않습니다.</p>
         <p>완성한 포스터를 저장할 때만 사진 보관함 추가 권한을 사용합니다. 권한은 iOS 설정에서 언제든 변경할 수 있습니다.</p>
         <p>앱 안에 보관되는 포스터와 환경설정(기본 종이·테두리 등)은 기기 내부에만 저장되며, 앱 삭제 시 함께 제거됩니다. CutTogether Pro 결제는 Apple StoreKit 을 통해 처리되며 당사는 결제 수단 정보를 받지 않습니다.</p>
+      </div>
+      <div class="app-block" data-app="newsmaker">
+        <p class="sub-label">속보메이커 (Newsmaker)</p>
+        <p>당사는 속보메이커 이용자로부터 어떠한 개인정보도 수집·전송·저장하지 않습니다. iOS·Android 모두 광고 SDK, 분석·크래시 보고 SDK, 계정 시스템, 결제 기능, 당사 서버 연동이 부재하며, Android 판은 인터넷 권한을 사용하지 않습니다.</p>
+        <p>입력한 헤드라인, 저장한 카드 이미지, 설정(알림 설정 등)은 기기 내 저장소(iOS UserDefaults·앱 폴더, Android 앱 전용 저장소)에만 저장되며, 당사 서버로 전송되지 않습니다. 앱을 삭제하면 함께 제거됩니다.</p>
+        <p>카드에 넣을 사진은 시스템 사진 선택기를 통해 이용자가 직접 고른 것만 앱에 전달되며, 앱이 사진 보관함(갤러리)을 열람하지 않으므로 사진 접근 권한을 요청하지 않습니다. 사진 속 인물의 배경 제거는 iOS 에서는 Apple Vision 프레임워크로, Android 에서는 Google ML Kit 피사체 분할(Subject Segmentation)로 기기 안에서만 수행되며, 사진과 잘라낸 이미지는 기기 밖으로 전송되지 않습니다. Android 의 배경 제거 모델은 앱이 아니라 기기의 Google Play 서비스가 내려받아 설치하며, 그 과정은 Google 의 정책을 따릅니다.</p>
+        <p>만든 카드는 이용자가 공유 버튼을 눌렀을 때 운영체제의 공유 기능으로 이용자가 고른 앱·위치에만 전달됩니다. 설정의 문의 메일을 이용하면 앱 버전·기기 모델·OS 버전·언어 설정이 메일 초안에 미리 채워지며, 이용자가 메일 앱에서 직접 보낼 때만 당사에 전달됩니다.</p>
+        <p class="sub-label">권한</p>
+        <p>알림 권한은 속보 알림을 위해 사용자 동의 하에 사용합니다. 알림은 기기 안에서 예약·표시되는 로컬 알림이며 외부 서버로 전송되지 않습니다. 권한은 기기 설정에서 언제든지 변경할 수 있습니다.</p>
+      </div>
+      <div class="app-block" data-app="capbox">
+        <p class="sub-label">CapBox</p>
+        <p>당사는 CapBox 이용자로부터 어떠한 개인정보도 수집·전송·저장하지 않습니다. iOS·Android 모두 광고 SDK, 분석·크래시 보고 SDK, 계정 시스템, 결제 기능, 당사 서버 연동이 부재하며, Android 판은 인터넷 권한을 사용하지 않습니다.</p>
+        <p>사진 속 텍스트 인식은 iOS 에서는 Apple Vision 프레임워크로, Android 에서는 앱에 포함된 Google ML Kit 텍스트 인식 모델로 기기 안에서만 수행됩니다(Android 판은 인식 모델을 따로 내려받지 않습니다). 인식한 텍스트와 검색 색인, 폴더 분류 기록, 설정은 기기 내 앱 전용 저장소에만 저장되며, 사진과 인식된 텍스트는 당사 서버나 외부 서비스로 전송되지 않습니다.</p>
+        <p>폴더 정리 결과는 iOS 에서는 사진 앱의 앨범(CapBox 폴더 안)으로 반영되고, Android 에서는 앱 안에 저장되며 이용자가 「갤러리 폴더로도 정리」를 켠 경우에만 사진 파일이 기기 갤러리의 Pictures/CapBox 폴더로 옮겨집니다. 휴지통에 모은 사진의 삭제는 시스템 또는 앱의 확인 창에서 이용자가 승인한 경우에만 실행됩니다.</p>
+        <p>iCloud 사진을 사용하는 iPhone 에서는 사진을 표시·분석하기 위해 iOS 사진 프레임워크가 이용자의 iCloud 사진 보관함(Apple)에서 원본 이미지를 내려받을 수 있습니다. 이는 Apple 시스템 기능이며 당사 서버를 거치지 않습니다.</p>
+        <p>설정의 문의 메일을 이용하면 앱 버전·기기 모델·OS 버전·언어 설정과 사진 보관함 집계(폴더 수, 정리·휴지통·스크린샷 사진 수, 사진 접근 권한 상태 — 사진·앨범 이름은 포함하지 않음)가 메일 초안에 미리 채워지며, 이용자가 메일 앱에서 직접 보낼 때만 당사에 전달됩니다.</p>
+        <p class="sub-label">권한</p>
+        <p>스크린샷과 사진을 찾아 정리하기 위해 사진 보관함(갤러리) 읽기·쓰기 권한을 사용자 동의 하에 사용합니다. 전체 사진 대신 선택한 사진만 허용할 수도 있습니다(iOS, Android 14 이상). 권한은 기기 설정에서 언제든지 변경할 수 있습니다.</p>
       </div>
       <div class="app-block" data-app="findlocal">
         <p class="sub-label">Local Link / 로컬링크</p>
@@ -563,6 +584,8 @@
       <p data-app="talkmemo">Talk Memo의 녹음 및 텍스트 데이터는 App Group 로컬 저장소에 보관되며, iCloud 동기화가 켜져 있는 경우 사용자의 iCloud 계정에도 저장됩니다. 앱을 삭제해도 iCloud 데이터는 남을 수 있으며, iOS 설정 &gt; Apple ID &gt; iCloud &gt; 저장공간 관리에서 직접 삭제할 수 있습니다.</p>
       <p data-app="honestcamera">Honest Camera는 사용자 데이터를 자체 서버에 저장하지 않습니다. 촬영된 사진은 iOS 사진 보관함에 저장되며, 이는 Apple Photos 프레임워크가 관리합니다. 앱을 삭제하면 앱이 보유하던 모든 설정(예: 온보딩 완료 플래그)이 함께 제거됩니다.</p>
       <p data-app="cuttogether">CutTogether는 사용자 데이터를 외부 서버에 저장하지 않습니다. 앱 보관함의 포스터는 기기 내 앱 폴더에 저장되며 앱 안에서 개별 또는 전체 삭제할 수 있고, 앱을 삭제하면 함께 제거됩니다. 사진 보관함에 저장한 포스터는 iOS 사진 앱이 관리하므로 앱 삭제와 무관하게 남습니다.</p>
+      <p data-app="newsmaker">속보메이커는 사용자 데이터를 외부 서버에 저장하지 않습니다. 저장한 카드와 설정은 기기 내 앱 저장소에 보관되며 앱 안에서 개별 또는 전체 삭제할 수 있고, 앱을 삭제하면 함께 제거됩니다. Android 기기에서 백업이 켜져 있으면 저장한 카드와 설정이 운영체제의 백업 기능으로 이용자의 Google 계정에 백업될 수 있습니다.</p>
+      <p data-app="capbox">CapBox는 사용자 데이터를 외부 서버에 저장하지 않습니다. 인식한 텍스트·분류 기록·설정은 기기 내 앱 전용 저장소에 보관되며, 앱을 삭제하면 함께 제거됩니다. 사진 보관함(갤러리)에 만든 앨범·폴더와 그 안의 사진은 기기 사진 앱이 관리하므로 앱 삭제와 무관하게 남습니다. Android 에서는 기기 백업·기기 이전 시 설정만 대상이 될 수 있으며, 분류 기록과 인식한 텍스트가 담긴 앱 데이터베이스는 제외됩니다.</p>
       <p data-app="findlocal">Local Link의 검색어·저장한 장소·환경 설정은 기기 내 UserDefaults 에 보관되며, 앱을 삭제하면 함께 제거됩니다. iCloud 동기화가 활성화된 상태에서는 최근 검색어와 저장한 장소가 사용자의 iCloud 계정에도 저장되며, 앱 삭제 후에도 iCloud 에 남을 수 있습니다. 향후 서버 기반 사용 지표가 활성화되는 경우 비식별 지표와 진단 로그는 서비스 개선과 오류 분석에 필요한 기간 동안 보관한 뒤 삭제하거나 집계 형태로 보관합니다. 원문 검색어와 저장한 장소명은 사용 지표로 수집하지 않는 것을 원칙으로 합니다.</p>
     </div>
 
@@ -651,7 +674,7 @@
 
   <!-- English -->
   <div id="lang-en">
-    <p class="meta">Effective: October 27, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
+    <p class="meta">Effective: December 6, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
     <p class="intro">kkiruk studio ("we") operates the apps listed below and is committed to protecting your privacy. This policy applies to all apps listed.</p>
     <p class="tab-label">Filter by app</p>
     <div class="app-tabs">
@@ -663,6 +686,8 @@
       <button data-filter="talkmemo" onclick="filterApp('talkmemo')">Talk Memo</button>
       <button data-filter="honestcamera" onclick="filterApp('honestcamera')">Honest Camera</button>
       <button data-filter="cuttogether" onclick="filterApp('cuttogether')">CutTogether</button>
+      <button data-filter="newsmaker" onclick="filterApp('newsmaker')">Newsmaker</button>
+      <button data-filter="capbox" onclick="filterApp('capbox')">CapBox</button>
       <button data-filter="findlocal" onclick="filterApp('findlocal')">Local Link</button>
       <button data-filter="palette2048" onclick="filterApp('palette2048')">Palette</button>
       <button data-filter="song2048" onclick="filterApp('song2048')">Song 2048</button>
@@ -719,6 +744,25 @@
         <p>Photos reach the app only through the iOS system photo picker, so the app never browses your library. Detecting people and objects and removing their backgrounds runs entirely on device through Apple's Vision framework; neither your photos nor the cut-outs leave the device.</p>
         <p>Photo Library Add permission is used only when you save a finished poster. Permissions can be changed at any time in iOS Settings.</p>
         <p>Posters kept inside the app and your preferences (default paper, sticker edge, and so on) are stored on device and removed when you uninstall. CutTogether Pro is purchased through Apple StoreKit; we never receive your payment details.</p>
+      </div>
+      <div class="app-block" data-app="newsmaker">
+        <p class="sub-label">Newsmaker (속보메이커)</p>
+        <p>We do not collect, transmit, or store any personal information from Newsmaker users. On both iOS and Android there are no advertising SDKs, no analytics or crash-reporting SDKs, no account system, no payment features, and no connection to our servers. The Android version does not use the Internet permission.</p>
+        <p>The headlines you enter, the card images you save, and your settings (such as notification preferences) are stored only on your device (UserDefaults and the app's folder on iOS; app-private storage on Android) and are never transmitted to our servers. They are removed when you uninstall the app.</p>
+        <p>Photos for your cards reach the app only through the system photo picker, so the app never browses your photo library (gallery) and does not request photo access permission. Removing the background around a person in your photo runs entirely on device, through Apple's Vision framework on iOS and Google ML Kit Subject Segmentation on Android; neither your photos nor the cut-outs leave the device. On Android, the background-removal model is downloaded and installed by Google Play services on your device, not by the app, and that process is subject to Google's policies.</p>
+        <p>Finished cards are passed only to the app or destination you choose, through your operating system's share feature, when you tap the share button. If you use the feedback mail in Settings, the app version, device model, OS version, and language setting are pre-filled in the draft and reach us only if you send the email yourself from your mail app.</p>
+        <p class="sub-label">Permissions</p>
+        <p>Notification permission is used, with your consent, for breaking-news notifications. Notifications are local notifications scheduled and shown on your device and are never transmitted to external servers. You can change this permission at any time in your device settings.</p>
+      </div>
+      <div class="app-block" data-app="capbox">
+        <p class="sub-label">CapBox</p>
+        <p>We do not collect, transmit, or store any personal information from CapBox users. On both iOS and Android there are no advertising SDKs, no analytics or crash-reporting SDKs, no account system, no payment features, and no connection to our servers. The Android version does not use the Internet permission.</p>
+        <p>Text recognition in your photos runs entirely on device, through Apple's Vision framework on iOS and the Google ML Kit text recognition models bundled with the app on Android (the Android version does not download recognition models separately). Recognized text, the search index, folder sorting records, and your settings are stored only in the app's private storage on your device; your photos and the recognized text are never transmitted to our servers or any external service.</p>
+        <p>On iOS, the folders you organize are reflected as albums (inside a CapBox folder) in the Photos app. On Android, they are kept inside the app, and photo files are moved into the Pictures/CapBox folder of your device gallery only if you turn on "Also sort into gallery folders". Photos collected in the trash are deleted only after you approve the deletion in a system or in-app confirmation dialog.</p>
+        <p>On an iPhone that uses iCloud Photos, the iOS Photos framework may download original images from your iCloud Photos library (Apple) so they can be displayed and analyzed. This is an Apple system feature and does not pass through our servers.</p>
+        <p>If you use the feedback mail in Settings, the app version, device model, OS version, language setting, and photo library counts (number of folders; numbers of sorted, trashed, and screenshot photos; photo access status — no photo or album names) are pre-filled in the draft and reach us only if you send the email yourself from your mail app.</p>
+        <p class="sub-label">Permissions</p>
+        <p>Photo library (gallery) read and write access is used, with your consent, to find and organize your screenshots and photos. You can also allow access to selected photos only instead of your whole library (iOS, and Android 14 and later). You can change this permission at any time in your device settings.</p>
       </div>
       <div class="app-block" data-app="findlocal">
         <p class="sub-label">Local Link / 로컬링크</p>
@@ -1123,6 +1167,8 @@
       <p data-app="talkmemo">Talk Memo's recordings and text data are stored in App Group local storage; if iCloud sync is enabled, they are also stored in your iCloud account. iCloud data may persist after uninstall — you can delete it directly from iOS Settings &gt; Apple ID &gt; iCloud &gt; Manage Storage.</p>
       <p data-app="honestcamera">Honest Camera does not store user data on any external server. Captured photos are saved to the iOS Photos library and managed by Apple's Photos framework. When you uninstall the app, all in-app preferences (such as the onboarding-completion flag) are removed.</p>
       <p data-app="cuttogether">CutTogether stores no user data on any external server. Posters in the in-app library live in the app's own folder, can be deleted one by one or all at once inside the app, and are removed when you uninstall. Posters you saved to Photos are managed by the iOS Photos app and stay there regardless.</p>
+      <p data-app="newsmaker">Newsmaker stores no user data on any external server. Saved cards and settings are kept in the app's storage on your device, can be deleted one by one or all at once inside the app, and are removed when you uninstall. On Android, if device backup is turned on, saved cards and settings may be backed up to your Google account through the operating system's backup feature.</p>
+      <p data-app="capbox">CapBox stores no user data on any external server. Recognized text, sorting records, and settings are kept in the app's private storage on your device and are removed when you uninstall. Albums and folders created in your photo library (gallery), and the photos in them, are managed by your device's photos app and stay there regardless. On Android, only settings may be included in device backup or device transfer; the app database holding sorting records and recognized text is excluded.</p>
       <p data-app="findlocal">Local Link search queries, saved places, and preferences are kept in on-device UserDefaults and removed when you uninstall the app. When iCloud sync is enabled, recent searches and saved places are also stored in your iCloud account; iCloud data may persist after uninstall. If server-based usage metrics are enabled in a future version, non-identifying metrics and diagnostic logs will be retained only as long as necessary for service improvement and error analysis, or kept in aggregated form. By default, raw search queries and saved place names are not collected as usage metrics.</p>
     </div>
 
