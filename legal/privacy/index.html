@@ -91,7 +91,7 @@
 
   <!-- 한국어 -->
   <div id="lang-ko" style="display:none;">
-    <p class="meta">시행일: 2026년 12월 22일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
+    <p class="meta">시행일: 2026년 12월 23일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
     <p class="intro">kkiruk studio(이하 "당사")는 아래 앱들을 운영하며, 이용자의 개인정보를 소중히 다룹니다. 본 방침은 아래 앱 모두에 적용됩니다.</p>
     <p class="tab-label">앱별로 보기</p>
     <div class="app-tabs">
@@ -114,6 +114,8 @@
       <button data-filter="nycsubwaylog" onclick="filterApp('nycsubwaylog')">NYC Subway Log</button>
       <button data-filter="twraillog" onclick="filterApp('twraillog')">鐵道誌</button>
       <button data-filter="cnraillog" onclick="filterApp('cnraillog')">铁迹</button>
+      <button data-filter="stationlog" onclick="filterApp('stationlog')">Stationlog</button>
+      <button data-filter="bahnlog" onclick="filterApp('bahnlog')">Bahnlog</button>
       <button data-filter="catscute" onclick="filterApp('catscute')">고양이는 정말 귀여워</button>
       <button data-filter="catspop" onclick="filterApp('catspop')">고양이는 정말 팡팡</button>
       <button data-filter="james" onclick="filterApp('james')">James 시리즈</button>
@@ -127,7 +129,7 @@
     <div class="section" data-app="all">
       <h2>수집하는 정보</h2>
       <p class="sub-label">공통</p>
-      <p>당사는 개인 식별 정보를 수집하지 않습니다. 대부분의 앱은 광고·분석 SDK를 사용하지 않으며, 사용하는 앱·게임(어제보다, Song 2048, Palette, Quote 2048, 테츠로그, 레일로그, NYC Subway Log, 鐵道誌, Offwork, 고양이는 정말 귀여워, 고양이는 정말 팡팡)은 아래 해당 항목에 그 내용을 명시합니다.</p>
+      <p>당사는 개인 식별 정보를 수집하지 않습니다. 대부분의 앱은 광고·분석 SDK를 사용하지 않으며, 사용하는 앱·게임(어제보다, Song 2048, Palette, Quote 2048, 테츠로그, 레일로그, NYC Subway Log, 鐵道誌, Stationlog, Bahnlog, Offwork, 고양이는 정말 귀여워, 고양이는 정말 팡팡)은 아래 해당 항목에 그 내용을 명시합니다.</p>
       <div class="app-block" data-app="pinclip">
         <p class="sub-label">Pinclip</p>
         <p>사용자가 저장한 영상 URL, 제목, 썸네일, 메모, 태그, 폴더 정보를 기기 내에 저장합니다. Pinclip Pro 구독자의 경우 해당 데이터가 사용자의 Apple iCloud 계정 내 private CloudKit 데이터베이스에 동기화되며, 이는 Apple의 개인정보 보호방침을 따릅니다. URL 공유 시 가져오는 메타데이터(제목, 썸네일 URL)는 원본 플랫폼(YouTube, TikTok 등)의 공개 API로 직접 요청되며 당사의 서버를 경유하지 않습니다.</p>
@@ -334,6 +336,46 @@
         <p class="sub-label">결제</p>
         <p>인앱 결제(铁迹 Pro 월간·연간 구독) 및 영수증 검증은 Apple StoreKit 을 통해 처리되며, 당사는 결제 수단 정보를 수집·저장하지 않습니다.</p>
       </div>
+      <div class="app-block" data-app="stationlog">
+        <p class="sub-label">Stationlog</p>
+        <p>당사는 Stationlog 이용자로부터 이름·이메일·계정과 같은 개인 식별 정보를 수집하지 않습니다. 광고 SDK, 외부 추적 도구, 계정 시스템, 당사 서버 연동이 모두 부재합니다.</p>
+        <p>이용자가 앱에서 생성하는 데이터(승차 기록, 역 방문 기록과 방문 일시, 메모, 즐겨찾기 노선, 완주 상태, 차량 기록, UI 환경설정)는 기기 내 SwiftData 저장소 및 UserDefaults 에 저장됩니다. 같은 Apple ID 로 로그인된 다른 기기로 자동 동기화하기 위해 방문 기록·즐겨찾기·메모 등 핵심 데이터는 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 동기화 데이터는 Apple iCloud 인프라에 저장되며 당사 서버를 거치지 않습니다. iCloud 동기화는 iOS 설정 &gt; Apple ID &gt; iCloud &gt; Stationlog 에서 끌 수 있습니다.</p>
+        <p class="sub-label">노선·역 데이터</p>
+        <p>앱에 수록된 노선·역·선로·경계 정보는 OpenStreetMap(© OpenStreetMap contributors, ODbL)과 Network Rail, NaPTAN(영국 교통부, DfT), Translink(OpenDataNI), 영국 통계청(ONS)의 공공 정보(Open Government Licence v3.0)를 가공해 앱 번들에 포함한 것입니다. 당사는 Network Rail·National Rail·Transport for London·Translink 및 그 밖의 철도 운영사와 제휴 관계가 없습니다.</p>
+        <p class="sub-label">사진</p>
+        <p>역 방문 기록 등에 첨부하는 사진은 <strong>기기 내 로컬 저장소에 저장</strong>됩니다. iCloud 동기화를 사용하는 경우, 같은 Apple ID 의 다른 기기에서도 사진을 볼 수 있도록 사진 파일이 이용자의 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 사진은 당사 서버로 전송되지 않으며 당사는 이를 열람할 수 없습니다. 앱 설정의 iCloud 동기화 화면에서 Wi-Fi 연결 시에만 사진을 동기화하도록 설정할 수 있습니다.</p>
+        <p class="sub-label">위치 정보</p>
+        <p>"내 위치" / "근처 역" 기능을 사용자가 직접 누를 때만 CoreLocation 으로 현재 위치를 요청합니다. 위치 정보는 일시적으로만 사용되며 당사 서버를 포함해 외부 서버로 전송되지 않습니다. 위치 권한은 iOS 설정에서 언제든지 변경할 수 있습니다.</p>
+        <p class="sub-label">지도 및 전면 전망(베타)</p>
+        <p>앱 내 지도는 Apple 지도(MapKit)로 표시됩니다. 완주 카드의 배경 지도도 Apple 지도(MapKit 스냅샷)로 만들며, 이때 Apple 지도 서비스에 이용자의 IP 주소와 요청한 지도 영역이 전달됩니다.</p>
+        <p>「전면 전망」(베타) 기능은 Mapbox, Inc. 의 위성 사진·지형 타일을 내려받아 표시합니다. 이때 이용자의 IP 주소와 요청한 지도 영역(비행하는 노선 구간의 좌표 범위)이 Mapbox 서버에 전달됩니다. 방문 기록·메모·개인 식별 정보는 전송되지 않습니다. Mapbox SDK 에 포함된 텔레메트리(위치·기기 정보 수집)는 <strong>기본적으로 꺼져 있으며</strong>, 이용자가 비행 화면의 ⓘ 메뉴에서 직접 켤 수 있습니다. 자세한 내용은 <a href="https://www.mapbox.com/legal/privacy" target="_blank" class="email">Mapbox 개인정보 보호방침</a>을 참고하세요. 전면 전망 동영상을 「비디오 저장」할 때는 사진 보관함에 추가하는 권한만 요청합니다.</p>
+        <p class="sub-label">사용 통계 (Firebase Analytics)</p>
+        <p>앱 개선을 위해 비식별 사용 이벤트(예: 화면 조회, 기능 사용 횟수, 앱 버전, OS 버전, 기기 종류, 언어 설정), Firebase 가 발급하는 기기 식별자(앱 인스턴스 ID), Pro 구매 여부를 Google Firebase Analytics 로 수집할 수 있습니다. 이름·이메일 등 직접 식별 정보는 포함되지 않으며, 광고 식별자(IDFA)는 사용하지 않고 이용자를 추적하지 않으며, 데이터를 판매하거나 마케팅 목적으로 사용하지 않습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" class="email">Google 개인정보 보호방침</a>을 참고하세요.</p>
+        <p class="sub-label">Community Records (시험 기능 · 선택 참여)</p>
+        <p>「Community Records」는 이용자가 앱에서 직접 <strong>참여를 선택한 경우에만</strong> 동작합니다. 참여하면 방문한 역의 목록(역 식별값의 해시)과 방문 역 수, 앱 버전이 Apple iCloud(CloudKit)의 공개 데이터베이스에 익명으로 저장됩니다. 방문 일시·메모·사진·이름·위치 정보는 전송하지 않으며, 당사 서버를 거치지 않습니다. 저장된 목록에는 이름이나 연락처가 포함되지 않고, 다른 참여자의 앱이 참여자 수·순위·역별 방문 비율을 집계하기 위해 이를 읽습니다. CloudKit 은 기록을 만든 iCloud 계정에 대응하는 익명 식별자를 함께 보관하며, 당사는 이를 통해 이용자의 신원을 확인할 수 없습니다. 참여에는 iCloud 로그인이 필요합니다. 참여는 앱의 설정에서 언제든지 그만둘 수 있고, 그만두면 저장된 목록은 삭제됩니다.</p>
+        <p class="sub-label">결제</p>
+        <p>인앱 결제(Stationlog Pro 월간·연간 구독) 및 영수증 검증은 Apple StoreKit 을 통해 처리되며, 당사는 결제 수단 정보를 수집·저장하지 않습니다.</p>
+      </div>
+      <div class="app-block" data-app="bahnlog">
+        <p class="sub-label">Bahnlog</p>
+        <p>당사는 Bahnlog 이용자로부터 이름·이메일·계정과 같은 개인 식별 정보를 수집하지 않습니다. 광고 SDK, 외부 추적 도구, 계정 시스템, 당사 서버 연동이 모두 부재합니다.</p>
+        <p>이용자가 앱에서 생성하는 데이터(승차 기록, 역 방문 기록과 방문 일시, 메모, 즐겨찾기 노선, 완주 상태, 차량 기록, UI 환경설정)는 기기 내 SwiftData 저장소 및 UserDefaults 에 저장됩니다. 같은 Apple ID 로 로그인된 다른 기기로 자동 동기화하기 위해 방문 기록·즐겨찾기·메모 등 핵심 데이터는 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 동기화 데이터는 Apple iCloud 인프라에 저장되며 당사 서버를 거치지 않습니다. iCloud 동기화는 iOS 설정 &gt; Apple ID &gt; iCloud &gt; Bahnlog 에서 끌 수 있습니다.</p>
+        <p class="sub-label">노선·역 데이터</p>
+        <p>앱에 수록된 노선·역·선로·경계·시간표 기반 정보는 OpenStreetMap(© OpenStreetMap-Mitwirkende, ODbL), © BKG(dl-de/by-2-0), DELFI e.V./GTFS.DE(CC BY 4.0)의 데이터를 가공해 앱 번들에 포함한 것입니다. 당사는 Deutsche Bahn 및 그 밖의 철도 운영사와 제휴 관계가 없습니다.</p>
+        <p class="sub-label">사진</p>
+        <p>역 방문 기록 등에 첨부하는 사진은 <strong>기기 내 로컬 저장소에 저장</strong>됩니다. iCloud 동기화를 사용하는 경우, 같은 Apple ID 의 다른 기기에서도 사진을 볼 수 있도록 사진 파일이 이용자의 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 사진은 당사 서버로 전송되지 않으며 당사는 이를 열람할 수 없습니다. 앱 설정의 iCloud 동기화 화면에서 Wi-Fi 연결 시에만 사진을 동기화하도록 설정할 수 있습니다.</p>
+        <p class="sub-label">위치 정보</p>
+        <p>"내 위치" / "근처 역" 기능을 사용자가 직접 누를 때만 CoreLocation 으로 현재 위치를 요청합니다. 위치 정보는 일시적으로만 사용되며 당사 서버를 포함해 외부 서버로 전송되지 않습니다. 위치 권한은 iOS 설정에서 언제든지 변경할 수 있습니다.</p>
+        <p class="sub-label">지도 및 전면 전망(베타)</p>
+        <p>앱 내 지도는 Apple 지도(MapKit)로 표시됩니다. 완주 카드의 배경 지도도 Apple 지도(MapKit 스냅샷)로 만들며, 이때 Apple 지도 서비스에 이용자의 IP 주소와 요청한 지도 영역이 전달됩니다.</p>
+        <p>「전면 전망」(베타) 기능은 Mapbox, Inc. 의 위성 사진·지형 타일을 내려받아 표시합니다. 이때 이용자의 IP 주소와 요청한 지도 영역(비행하는 노선 구간의 좌표 범위)이 Mapbox 서버에 전달됩니다. 방문 기록·메모·개인 식별 정보는 전송되지 않습니다. Mapbox SDK 에 포함된 텔레메트리(위치·기기 정보 수집)는 <strong>기본적으로 꺼져 있으며</strong>, 이용자가 비행 화면의 ⓘ 메뉴에서 직접 켤 수 있습니다. 자세한 내용은 <a href="https://www.mapbox.com/legal/privacy" target="_blank" class="email">Mapbox 개인정보 보호방침</a>을 참고하세요. 전면 전망 동영상을 「비디오 저장」할 때는 사진 보관함에 추가하는 권한만 요청합니다.</p>
+        <p class="sub-label">사용 통계 (Firebase Analytics)</p>
+        <p>앱 개선을 위해 비식별 사용 이벤트(예: 화면 조회, 기능 사용 횟수, 앱 버전, OS 버전, 기기 종류, 언어 설정), Firebase 가 발급하는 기기 식별자(앱 인스턴스 ID), Pro 구매 여부를 Google Firebase Analytics 로 수집할 수 있습니다. 이름·이메일 등 직접 식별 정보는 포함되지 않으며, 광고 식별자(IDFA)는 사용하지 않고 이용자를 추적하지 않으며, 데이터를 판매하거나 마케팅 목적으로 사용하지 않습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" class="email">Google 개인정보 보호방침</a>을 참고하세요.</p>
+        <p class="sub-label">Community-Statistik (시험 기능 · 선택 참여)</p>
+        <p>「Community-Statistik」는 이용자가 앱에서 직접 <strong>참여를 선택한 경우에만</strong> 동작합니다. 참여하면 방문한 역의 목록(역 식별값의 해시)과 방문 역 수, 앱 버전이 Apple iCloud(CloudKit)의 공개 데이터베이스에 익명으로 저장됩니다. 방문 일시·메모·사진·이름·위치 정보는 전송하지 않으며, 당사 서버를 거치지 않습니다. 저장된 목록에는 이름이나 연락처가 포함되지 않고, 다른 참여자의 앱이 참여자 수·순위·역별 방문 비율을 집계하기 위해 이를 읽습니다. CloudKit 은 기록을 만든 iCloud 계정에 대응하는 익명 식별자를 함께 보관하며, 당사는 이를 통해 이용자의 신원을 확인할 수 없습니다. 참여에는 iCloud 로그인이 필요합니다. 참여는 앱의 설정에서 언제든지 그만둘 수 있고, 그만두면 저장된 목록은 삭제됩니다.</p>
+        <p class="sub-label">결제</p>
+        <p>인앱 결제(Bahnlog Pro 월간·연간 구독) 및 영수증 검증은 Apple StoreKit 을 통해 처리되며, 당사는 결제 수단 정보를 수집·저장하지 않습니다.</p>
+      </div>
       <div class="app-block" data-app="catscute catspop">
         <p class="sub-label">고양이는 정말 귀여워 · 고양이는 정말 팡팡</p>
         <p>광고 제공 및 서비스 분석을 위해 SDK·플랫폼을 통해 광고 식별자(ADID, IDFA), 기기 정보(모델명, OS 버전, 언어, 국가, 앱 버전 등), 로그 데이터(앱 실행 시간, 충돌 보고서, 오류 로그, 사용 통계 등)가 자동 수집됩니다.</p>
@@ -448,6 +490,18 @@
         <tr data-app="cnraillog"><td>Apple Core Location</td><td>铁迹 — "내 위치"/"근처 역" 탭 시 현재 위치 일시 조회</td></tr>
         <tr data-app="cnraillog"><td>Apple MapKit</td><td>铁迹 — 앱 내 지도 화면 표시</td></tr>
         <tr data-app="cnraillog"><td>Apple StoreKit</td><td>铁迹 — Pro 구독 결제·영수증 검증</td></tr>
+        <tr data-app="stationlog"><td>Apple iCloud (CloudKit)</td><td>Stationlog — 같은 Apple ID 기기 간 방문 기록·즐겨찾기·메모·사진 동기화 · 「Community Records」 참여 시 방문 역 목록(익명)을 공개 데이터베이스에 저장</td></tr>
+        <tr data-app="stationlog"><td>Apple Core Location</td><td>Stationlog — "내 위치"/"근처 역" 탭 시 현재 위치 일시 조회</td></tr>
+        <tr data-app="stationlog"><td>Apple MapKit</td><td>Stationlog — 앱 내 지도 화면 표시</td></tr>
+        <tr data-app="stationlog"><td>Apple StoreKit</td><td>Stationlog — Pro 구독 결제·영수증 검증</td></tr>
+        <tr data-app="stationlog"><td>Mapbox, Inc.</td><td>Stationlog — 「전면 전망」(베타)의 위성 사진·지형 타일 제공 (IP 주소·요청 지도 영역 전달, 텔레메트리 기본 꺼짐)</td></tr>
+        <tr data-app="stationlog"><td>Google Firebase Analytics</td><td>Stationlog — 비식별 사용 통계 (IDFA 미사용)</td></tr>
+        <tr data-app="bahnlog"><td>Apple iCloud (CloudKit)</td><td>Bahnlog — 같은 Apple ID 기기 간 방문 기록·즐겨찾기·메모·사진 동기화 · 「Community-Statistik」 참여 시 방문 역 목록(익명)을 공개 데이터베이스에 저장</td></tr>
+        <tr data-app="bahnlog"><td>Apple Core Location</td><td>Bahnlog — "내 위치"/"근처 역" 탭 시 현재 위치 일시 조회</td></tr>
+        <tr data-app="bahnlog"><td>Apple MapKit</td><td>Bahnlog — 앱 내 지도 화면 표시</td></tr>
+        <tr data-app="bahnlog"><td>Apple StoreKit</td><td>Bahnlog — Pro 구독 결제·영수증 검증</td></tr>
+        <tr data-app="bahnlog"><td>Mapbox, Inc.</td><td>Bahnlog — 「전면 전망」(베타)의 위성 사진·지형 타일 제공 (IP 주소·요청 지도 영역 전달, 텔레메트리 기본 꺼짐)</td></tr>
+        <tr data-app="bahnlog"><td>Google Firebase Analytics</td><td>Bahnlog — 비식별 사용 통계 (IDFA 미사용)</td></tr>
         <tr data-app="talkmemo"><td>Notion API</td><td>Talk Memo — 사용자 자체 API 키로 메모 직접 전송 (사용자 명시적 선택 시)</td></tr>
         <tr data-app="catscute catspop"><td>Google LLC (Firebase, AdMob)</td><td>고양이는 정말 귀여워·팡팡 — 광고 제공 및 분석 (광고 식별자, 기기 정보, 사용 로그)</td></tr>
         <tr data-app="catscute catspop"><td>Meta Platforms, Inc. (Audience Network)</td><td>고양이는 정말 귀여워·팡팡 — 광고 제공 (광고 식별자, 기기 정보)</td></tr>
@@ -465,10 +519,10 @@
       <h2>개인정보 국외 이전</h2>
       <p>일부 기능 제공 과정에서 이용자의 개인정보가 아래와 같이 국외로 이전될 수 있습니다. 이전에 동의하지 않는 경우 해당 기능을 사용하지 않거나 해당 앱을 이용하지 않으실 수 있습니다.</p>
       <p class="note">아래 수령자는 별도로 표기한 경우(스위스·중국)를 제외하고 모두 미국 소재입니다. 미국에는 EU GDPR·한국 개인정보보호법·일본 개인정보보호법(APPI)과 같은 포괄적 연방 개인정보 보호법이 없으며, 분야별 연방법과 주(州)법으로 규율됩니다. 각 수령자는 자사 개인정보 보호방침 및 계약상 보호조치(표준계약조항 등)에 따라 데이터를 보호합니다. 스위스는 연방 데이터보호법(FADP)으로, 중국은 개인정보보호법(PIPL)으로 개인정보를 규율합니다.</p>
-      <div class="app-block" data-app="pinclip thanyesterday runnote talkmemo findlocal palette2048 quote2048 tetsulog raillog nycsubwaylog twraillog cnraillog">
+      <div class="app-block" data-app="pinclip thanyesterday runnote talkmemo findlocal palette2048 quote2048 tetsulog raillog nycsubwaylog twraillog cnraillog stationlog bahnlog">
         <p class="sub-label">Apple Inc. (미국)</p>
         <ul>
-          <li>이전 항목: 위치 정보(어제보다·테츠로그·레일로그·NYC Subway Log·鐵道誌·铁迹), 건강 데이터(RunNote), iCloud 저장 데이터(Pinclip Pro·Talk Memo·Local Link·Palette·Quote 2048·테츠로그·레일로그·NYC Subway Log·鐵道誌·铁迹), 음성 인식 관련 데이터(Talk Memo)</li>
+          <li>이전 항목: 위치 정보(어제보다·테츠로그·레일로그·NYC Subway Log·鐵道誌·铁迹·Stationlog·Bahnlog), 건강 데이터(RunNote), iCloud 저장 데이터(Pinclip Pro·Talk Memo·Local Link·Palette·Quote 2048·테츠로그·레일로그·NYC Subway Log·鐵道誌·铁迹·Stationlog·Bahnlog), 음성 인식 관련 데이터(Talk Memo)</li>
           <li>이전 시점·방법: 해당 API 호출 시 네트워크(TLS) 전송</li>
           <li>이전 목적: WeatherKit, HealthKit, iCloud(CloudKit·Key-Value Store), CoreLocation, Speech Recognition 기능 제공</li>
           <li>보유·이용 기간: <a href="https://www.apple.com/legal/privacy/" target="_blank" class="email">Apple 개인정보 보호방침</a>에 따름</li>
@@ -698,7 +752,7 @@
 
   <!-- English -->
   <div id="lang-en">
-    <p class="meta">Effective: December 22, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
+    <p class="meta">Effective: December 23, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
     <p class="intro">kkiruk studio ("we") operates the apps listed below and is committed to protecting your privacy. This policy applies to all apps listed.</p>
     <p class="tab-label">Filter by app</p>
     <div class="app-tabs">
@@ -721,6 +775,8 @@
       <button data-filter="nycsubwaylog" onclick="filterApp('nycsubwaylog')">NYC Subway Log</button>
       <button data-filter="twraillog" onclick="filterApp('twraillog')">Taiwan Rail Log</button>
       <button data-filter="cnraillog" onclick="filterApp('cnraillog')">China Rail Log</button>
+      <button data-filter="stationlog" onclick="filterApp('stationlog')">Stationlog</button>
+      <button data-filter="bahnlog" onclick="filterApp('bahnlog')">Bahnlog</button>
       <button data-filter="catscute" onclick="filterApp('catscute')">Cats are Cute</button>
       <button data-filter="catspop" onclick="filterApp('catspop')">Cats are Cute: Pop Time!</button>
       <button data-filter="james" onclick="filterApp('james')">James Series</button>
@@ -734,7 +790,7 @@
     <div class="section" data-app="all">
       <h2>Information we collect</h2>
       <p class="sub-label">All apps</p>
-      <p>We do not collect personally identifiable information. Most of our apps use no advertising or analytics SDKs; apps that do (ThanYesterday, Song 2048, Palette, Quote 2048, Tetsulog, Raillog, NYC Subway Log, Taiwan Rail Log, Offwork; the games Cats are Cute and Cats are Cute: Pop Time!) disclose this in their app section below.</p>
+      <p>We do not collect personally identifiable information. Most of our apps use no advertising or analytics SDKs; apps that do (ThanYesterday, Song 2048, Palette, Quote 2048, Tetsulog, Raillog, NYC Subway Log, Taiwan Rail Log, Stationlog, Bahnlog, Offwork; the games Cats are Cute and Cats are Cute: Pop Time!) disclose this in their app section below.</p>
       <div class="app-block" data-app="pinclip">
         <p class="sub-label">Pinclip</p>
         <p>Video URLs, titles, thumbnails, notes, tags, and folder information you save are stored on your device. For Pinclip Pro subscribers, this data is synced to your Apple iCloud account's private CloudKit database, subject to Apple's Privacy Policy. Metadata (titles, thumbnail URLs) fetched when sharing a URL is requested directly from the origin platform's public API (YouTube, TikTok, etc.) and never passes through our servers.</p>
@@ -941,6 +997,46 @@
         <p class="sub-label">Payments</p>
         <p>In-app purchases (China Rail Log Pro monthly / yearly subscriptions) and receipt validation are handled entirely by Apple StoreKit; we do not collect or store any payment method information.</p>
       </div>
+      <div class="app-block" data-app="stationlog">
+        <p class="sub-label">Stationlog</p>
+        <p>We do not collect personally identifying information such as your name, email address, or account from Stationlog users. There are no advertising SDKs, no external tracking tools, no account system, and no connection to our own servers.</p>
+        <p>Data you create in the app (ride records, station visit records and visit dates, notes, favorite lines, completion status, rolling-stock records, and UI preferences) is stored on your device using SwiftData and UserDefaults. To sync automatically with your other devices signed in to the same Apple ID, core data such as visit records, favorites, and notes is also stored in the private CloudKit database of your Apple iCloud account. Synced data is stored on Apple iCloud infrastructure and does not pass through our servers. You can turn off iCloud sync in iOS Settings &gt; Apple ID &gt; iCloud &gt; Stationlog.</p>
+        <p class="sub-label">Line and station data</p>
+        <p>Line, station, track, and boundary information is processed from OpenStreetMap (© OpenStreetMap contributors, ODbL) and from public sector information of Network Rail, NaPTAN (Department for Transport), Translink (via OpenDataNI), and the Office for National Statistics (Open Government Licence v3.0), and bundled with the app. We are not affiliated with Network Rail, National Rail, Transport for London, Translink, or any other rail operator.</p>
+        <p class="sub-label">Photos</p>
+        <p>Photos you attach to station visit records and similar entries are <strong>stored locally on your device</strong>. If you use iCloud sync, photo files are also stored in the private CloudKit database of your Apple iCloud account so that they can be viewed on your other devices with the same Apple ID. Photos are not sent to our servers and we cannot access them. On the iCloud sync screen in the app settings, you can choose to sync photos only over Wi-Fi.</p>
+        <p class="sub-label">Location</p>
+        <p>We request your current location through CoreLocation only when you tap "My location" / "Nearby stations". Location is used transiently and is not sent to our servers or any other external server. You can change the location permission at any time in iOS Settings.</p>
+        <p class="sub-label">Maps and Flyover (beta)</p>
+        <p>In-app maps are displayed with Apple Maps (MapKit). The background map of line-completion cards is also made with Apple Maps (MapKit snapshots). Your IP address and the requested map area are sent to the Apple Maps service.</p>
+        <p>The Flyover (beta) feature downloads and displays satellite imagery and terrain tiles from Mapbox, Inc. Your IP address and the requested map area (the coordinate range of the stretch being flown) are sent to Mapbox servers. Visit records, notes, and personally identifying information are not sent. The telemetry included in the Mapbox SDK (collection of location and device information) is <strong>off by default</strong>; you can turn it on yourself from the ⓘ menu on the flyover screen. See the <a href="https://www.mapbox.com/legal/privacy" target="_blank" class="email">Mapbox Privacy Policy</a> for details. When you save a Flyover video, we only request permission to add to your photo library.</p>
+        <p class="sub-label">Usage analytics (Firebase Analytics)</p>
+        <p>To improve the app, non-identifying usage events (e.g. screen views, feature usage counts, app version, OS version, device type, language setting), a device identifier issued by Firebase (app instance ID), and whether you have purchased Pro may be collected with Google Firebase Analytics. No directly identifying information such as name or email is included; we do not use the advertising identifier (IDFA), do not track you, and do not sell the data or use it for marketing. See the <a href="https://policies.google.com/privacy" target="_blank" class="email">Google Privacy Policy</a> for details.</p>
+        <p class="sub-label">Community Records (experimental · opt-in)</p>
+        <p>Community Records works <strong>only if you choose to join</strong> in the app. When you join, the list of stations you have visited (as hashes of station identifiers), the number of visited stations, and the app version are stored anonymously in the public database of Apple iCloud (CloudKit). Visit dates, notes, photos, names, and location are not sent, and nothing passes through our servers. The stored list contains no name or contact details, and other participants' apps read it to compute participant counts, rankings, and the share of participants who visited each station. CloudKit also keeps an anonymous identifier corresponding to the iCloud account that created the record; we cannot identify you from it. Joining requires an iCloud sign-in. You can leave at any time in the app settings, and the stored list is deleted when you do.</p>
+        <p class="sub-label">Payments</p>
+        <p>In-app purchases (Stationlog Pro monthly / yearly subscriptions) and receipt validation are handled entirely by Apple StoreKit; we do not collect or store any payment method information.</p>
+      </div>
+      <div class="app-block" data-app="bahnlog">
+        <p class="sub-label">Bahnlog</p>
+        <p>We do not collect personally identifying information such as your name, email address, or account from Bahnlog users. There are no advertising SDKs, no external tracking tools, no account system, and no connection to our own servers.</p>
+        <p>Data you create in the app (ride records, station visit records and visit dates, notes, favorite lines, completion status, rolling-stock records, and UI preferences) is stored on your device using SwiftData and UserDefaults. To sync automatically with your other devices signed in to the same Apple ID, core data such as visit records, favorites, and notes is also stored in the private CloudKit database of your Apple iCloud account. Synced data is stored on Apple iCloud infrastructure and does not pass through our servers. You can turn off iCloud sync in iOS Settings &gt; Apple ID &gt; iCloud &gt; Bahnlog.</p>
+        <p class="sub-label">Line and station data</p>
+        <p>Line, station, track, boundary, and timetable-derived information is processed from OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL), © BKG (dl-de/by-2-0), and DELFI e.V./GTFS.DE (CC BY 4.0), and bundled with the app. We are not affiliated with Deutsche Bahn or any other rail operator.</p>
+        <p class="sub-label">Photos</p>
+        <p>Photos you attach to station visit records and similar entries are <strong>stored locally on your device</strong>. If you use iCloud sync, photo files are also stored in the private CloudKit database of your Apple iCloud account so that they can be viewed on your other devices with the same Apple ID. Photos are not sent to our servers and we cannot access them. On the iCloud sync screen in the app settings, you can choose to sync photos only over Wi-Fi.</p>
+        <p class="sub-label">Location</p>
+        <p>We request your current location through CoreLocation only when you tap "My location" / "Nearby stations". Location is used transiently and is not sent to our servers or any other external server. You can change the location permission at any time in iOS Settings.</p>
+        <p class="sub-label">Maps and Flyover (beta)</p>
+        <p>In-app maps are displayed with Apple Maps (MapKit). The background map of line-completion cards is also made with Apple Maps (MapKit snapshots). Your IP address and the requested map area are sent to the Apple Maps service.</p>
+        <p>The Flyover (beta) feature downloads and displays satellite imagery and terrain tiles from Mapbox, Inc. Your IP address and the requested map area (the coordinate range of the stretch being flown) are sent to Mapbox servers. Visit records, notes, and personally identifying information are not sent. The telemetry included in the Mapbox SDK (collection of location and device information) is <strong>off by default</strong>; you can turn it on yourself from the ⓘ menu on the flyover screen. See the <a href="https://www.mapbox.com/legal/privacy" target="_blank" class="email">Mapbox Privacy Policy</a> for details. When you save a Flyover video, we only request permission to add to your photo library.</p>
+        <p class="sub-label">Usage analytics (Firebase Analytics)</p>
+        <p>To improve the app, non-identifying usage events (e.g. screen views, feature usage counts, app version, OS version, device type, language setting), a device identifier issued by Firebase (app instance ID), and whether you have purchased Pro may be collected with Google Firebase Analytics. No directly identifying information such as name or email is included; we do not use the advertising identifier (IDFA), do not track you, and do not sell the data or use it for marketing. See the <a href="https://policies.google.com/privacy" target="_blank" class="email">Google Privacy Policy</a> for details.</p>
+        <p class="sub-label">Community-Statistik (experimental · opt-in)</p>
+        <p>Community-Statistik works <strong>only if you choose to join</strong> in the app. When you join, the list of stations you have visited (as hashes of station identifiers), the number of visited stations, and the app version are stored anonymously in the public database of Apple iCloud (CloudKit). Visit dates, notes, photos, names, and location are not sent, and nothing passes through our servers. The stored list contains no name or contact details, and other participants' apps read it to compute participant counts, rankings, and the share of participants who visited each station. CloudKit also keeps an anonymous identifier corresponding to the iCloud account that created the record; we cannot identify you from it. Joining requires an iCloud sign-in. You can leave at any time in the app settings, and the stored list is deleted when you do.</p>
+        <p class="sub-label">Payments</p>
+        <p>In-app purchases (Bahnlog Pro monthly / yearly subscriptions) and receipt validation are handled entirely by Apple StoreKit; we do not collect or store any payment method information.</p>
+      </div>
       <div class="app-block" data-app="catscute catspop">
         <p class="sub-label">Cats are Cute · Cats are Cute: Pop Time!</p>
         <p>To serve ads and analyze the service, the following is collected automatically via SDKs and platforms: advertising identifiers (ADID, IDFA), device information (model, OS version, language, country, app version, etc.), and log data (app launch times, crash reports, error logs, usage statistics, etc.).</p>
@@ -1055,6 +1151,18 @@
         <tr data-app="cnraillog"><td>Apple Core Location</td><td>China Rail Log — transient location lookup when you tap "My location" / "Nearby stations"</td></tr>
         <tr data-app="cnraillog"><td>Apple MapKit</td><td>China Rail Log — rendering the in-app map screen</td></tr>
         <tr data-app="cnraillog"><td>Apple StoreKit</td><td>China Rail Log — Pro subscription payments &amp; receipt validation</td></tr>
+        <tr data-app="stationlog"><td>Apple iCloud (CloudKit)</td><td>Stationlog — visit records, favorites, notes, and photos sync across devices on the same Apple ID; if you join Community Records, your anonymous list of visited stations is stored in the public database</td></tr>
+        <tr data-app="stationlog"><td>Apple Core Location</td><td>Stationlog — transient location lookup when you tap "My location" / "Nearby stations"</td></tr>
+        <tr data-app="stationlog"><td>Apple MapKit</td><td>Stationlog — rendering the in-app map screen</td></tr>
+        <tr data-app="stationlog"><td>Apple StoreKit</td><td>Stationlog — Pro subscription payments &amp; receipt validation</td></tr>
+        <tr data-app="stationlog"><td>Mapbox, Inc.</td><td>Stationlog — satellite imagery and terrain tiles for the Flyover (beta) (IP address and requested map area are sent; telemetry off by default)</td></tr>
+        <tr data-app="stationlog"><td>Google Firebase Analytics</td><td>Stationlog — non-identifying usage analytics (no IDFA)</td></tr>
+        <tr data-app="bahnlog"><td>Apple iCloud (CloudKit)</td><td>Bahnlog — visit records, favorites, notes, and photos sync across devices on the same Apple ID; if you join Community-Statistik, your anonymous list of visited stations is stored in the public database</td></tr>
+        <tr data-app="bahnlog"><td>Apple Core Location</td><td>Bahnlog — transient location lookup when you tap "My location" / "Nearby stations"</td></tr>
+        <tr data-app="bahnlog"><td>Apple MapKit</td><td>Bahnlog — rendering the in-app map screen</td></tr>
+        <tr data-app="bahnlog"><td>Apple StoreKit</td><td>Bahnlog — Pro subscription payments &amp; receipt validation</td></tr>
+        <tr data-app="bahnlog"><td>Mapbox, Inc.</td><td>Bahnlog — satellite imagery and terrain tiles for the Flyover (beta) (IP address and requested map area are sent; telemetry off by default)</td></tr>
+        <tr data-app="bahnlog"><td>Google Firebase Analytics</td><td>Bahnlog — non-identifying usage analytics (no IDFA)</td></tr>
         <tr data-app="talkmemo"><td>Notion API</td><td>Talk Memo — direct memo transfer using your own API key (only on explicit user action)</td></tr>
         <tr data-app="catscute catspop"><td>Google LLC (Firebase, AdMob)</td><td>Cats are Cute / Pop Time! — ad serving and analytics (ad identifiers, device info, usage logs)</td></tr>
         <tr data-app="catscute catspop"><td>Meta Platforms, Inc. (Audience Network)</td><td>Cats are Cute / Pop Time! — ad serving (ad identifiers, device info)</td></tr>
@@ -1072,10 +1180,10 @@
       <h2>International data transfers</h2>
       <p>To provide certain features, your personal data may be transferred outside of your country as described below. If you do not wish to consent to a transfer, you may choose not to use the corresponding feature or app.</p>
       <p class="note">All recipients below are located in the United States unless otherwise indicated (Switzerland, China). The United States does not have a single comprehensive federal privacy law comparable to the EU GDPR, Korea's PIPA, or Japan's APPI; privacy is governed by sector-specific federal laws and state laws. Each recipient protects data under its own privacy policy and contractual safeguards (such as Standard Contractual Clauses). Switzerland regulates personal data under its Federal Act on Data Protection (FADP), and China under its Personal Information Protection Law (PIPL).</p>
-      <div class="app-block" data-app="pinclip thanyesterday runnote talkmemo findlocal palette2048 quote2048 tetsulog raillog nycsubwaylog twraillog cnraillog">
+      <div class="app-block" data-app="pinclip thanyesterday runnote talkmemo findlocal palette2048 quote2048 tetsulog raillog nycsubwaylog twraillog cnraillog stationlog bahnlog">
         <p class="sub-label">Apple Inc. (United States)</p>
         <ul>
-          <li>Data: location (ThanYesterday, Tetsulog, Raillog, NYC Subway Log, Taiwan Rail Log, China Rail Log), health data (RunNote), iCloud-synced data (Pinclip Pro · Talk Memo · Local Link · Palette · Quote 2048 · Tetsulog · Raillog · NYC Subway Log · Taiwan Rail Log · China Rail Log), speech recognition data (Talk Memo)</li>
+          <li>Data: location (ThanYesterday, Tetsulog, Raillog, NYC Subway Log, Taiwan Rail Log, China Rail Log, Stationlog, Bahnlog), health data (RunNote), iCloud-synced data (Pinclip Pro · Talk Memo · Local Link · Palette · Quote 2048 · Tetsulog · Raillog · NYC Subway Log · Taiwan Rail Log · China Rail Log · Stationlog · Bahnlog), speech recognition data (Talk Memo)</li>
           <li>Timing &amp; method: transmitted over TLS when the relevant API is called</li>
           <li>Purpose: providing WeatherKit, HealthKit, iCloud (CloudKit · Key-Value Store), Core Location, and Speech Recognition features</li>
           <li>Retention: governed by the <a href="https://www.apple.com/legal/privacy/" target="_blank" class="email">Apple Privacy Policy</a></li>
