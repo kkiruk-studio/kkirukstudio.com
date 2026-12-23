@@ -8,7 +8,7 @@ import json, pathlib
 ROOT = pathlib.Path(__file__).parent
 BASE_URL = "https://www.kkirukstudio.com/ajaj/"
 OG_IMAGE = BASE_URL + "og.png"
-APP_STORE_URL = ""  # TODO: fill after App Store approval (pre-release: "coming soon" button)
+APP_STORE_URL = "https://apps.apple.com/app/id6830044801"
 
 LEVEL_COLORS = ["#9a9a8c", "#c9a766", "#B8792A", "#8f5a16", "#5e3a0c"]
 
@@ -22,7 +22,7 @@ LOCALES = {
         "levels": ["صافٍ", "غبار خفيف", "غبار", "غبار كثيف", "عاصفة ترابية"],
         "compare": "هل الغبار اليوم أسوأ من أمس؟",
         "sub": "عجاج تطبيق طقس لدول الخليج يضع الغبار والرياح أولاً. افتح التطبيق وسترى الجواب بخط كبير، وهل هو أسوأ أو أنظف من أمس في نفس الساعة.",
-        "soon": "قريباً على App Store", "note": "مجاني · iPhone",
+        "soon": "قريباً على App Store", "get": "تنزيل من App Store", "note": "مجاني · iPhone",
         "hero_alt": "الشاشة الرئيسية لتطبيق عجاج",
         "lv_kicker": "مستوى الغبار", "lv_h2": "خمس مستويات، <em>كلمة واحدة</em>.",
         "feat_kicker": "التفاصيل", "feat_h2": "كل ما يهمّك <em>عن الجو.</em>",
@@ -49,7 +49,7 @@ LOCALES = {
         "levels": ["Clear", "Light dust", "Dusty", "Heavy dust", "Dust storm"],
         "compare": "Is the dust worse than yesterday?",
         "sub": "Ajaj is a Gulf weather app that puts dust and wind first. Open it and the answer is right there in big type, and whether it is worse or cleaner than yesterday at the same hour.",
-        "soon": "Coming soon to the App Store", "note": "FREE · IPHONE",
+        "soon": "Coming soon to the App Store", "get": "Download on the App Store", "note": "FREE · IPHONE",
         "hero_alt": "Ajaj main screen",
         "lv_kicker": "DUST LEVELS", "lv_h2": "Five levels, <em>one word</em>.",
         "feat_kicker": "DETAILS", "feat_h2": "Everything you need <em>about the air.</em>",
@@ -80,12 +80,13 @@ def render(key):
                 f'<link rel="alternate" hreflang="ar" href="{BASE_URL}">\n'
                 f'<link rel="alternate" hreflang="en" href="{BASE_URL}en/">')
     nav = "".join(f'<a href="{(rel + d) if d else (rel or "./")}"{" class=cur" if d == loc["dir"] else ""} hreflang="{"en" if d else "ar"}">{l}</a>' for d, l in LANG_LABELS)
-    button = (f'<a class="btn-soon" id="storeLink" href="#" aria-disabled="true">{loc["soon"]}</a>')
+    button = (f'<a class="btn-soon" id="storeLink" href="{APP_STORE_URL}">{loc["get"]}</a>' if APP_STORE_URL
+              else f'<a class="btn-soon" id="storeLink" href="#" aria-disabled="true">{loc["soon"]}</a>')
     levels = "".join(f'<div style="color:{c}">{w}</div>' for w, c in zip(loc["levels"], LEVEL_COLORS))
     feats = "".join(f'<div class="feat"><h3>{h}</h3><p>{p}</p></div>' for h, p in loc["feats"])
     jsonld = json.dumps({"@context": "https://schema.org", "@type": "MobileApplication",
         "name": loc["title"].split(" — ")[0], "operatingSystem": "iOS", "applicationCategory": "WeatherApplication",
-        "description": loc["desc"], "url": canonical, "inLanguage": loc["lang"],
+        "description": loc["desc"], "url": canonical, "inLanguage": loc["lang"], "installUrl": APP_STORE_URL,
         "author": {"@type": "Organization", "name": "kkiruk studio", "url": "https://www.kkirukstudio.com/"}},
         ensure_ascii=False)
     html = f"""<!doctype html>
@@ -168,14 +169,6 @@ def render(key):
 </div></footer>
 
 <script>
-  // After App Store approval, set the real URL (also set APP_STORE_URL in build.py)
-  const APP_STORE_URL = "{APP_STORE_URL}";
-  if (APP_STORE_URL) {{
-    for (const id of ["storeLink", "storeLink2"]) {{
-      const a = document.getElementById(id);
-      a.href = APP_STORE_URL; a.textContent = "App Store"; a.removeAttribute("aria-disabled"); a.style.cursor = "pointer";
-    }}
-  }}
   const words = {json.dumps(loc['levels'], ensure_ascii=False)};
   const colors = {json.dumps(LEVEL_COLORS)};
   const el = document.getElementById("word");

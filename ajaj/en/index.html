@@ -24,7 +24,7 @@
 <link rel="icon" type="image/png" href="../assets/icon-180.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
 <link rel="stylesheet" href="../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Ajaj: Dust & Wind Weather", "operatingSystem": "iOS", "applicationCategory": "WeatherApplication", "description": "Is the dust worse than yesterday? Which way is the wind coming from? Ajaj answers at a glance. A Gulf weather app that puts dust and wind first.", "url": "https://www.kkirukstudio.com/ajaj/en/", "inLanguage": "en", "author": {"@type": "Organization", "name": "kkiruk studio", "url": "https://www.kkirukstudio.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Ajaj: Dust & Wind Weather", "operatingSystem": "iOS", "applicationCategory": "WeatherApplication", "description": "Is the dust worse than yesterday? Which way is the wind coming from? Ajaj answers at a glance. A Gulf weather app that puts dust and wind first.", "url": "https://www.kkirukstudio.com/ajaj/en/", "inLanguage": "en", "installUrl": "https://apps.apple.com/app/id6830044801", "author": {"@type": "Organization", "name": "kkiruk studio", "url": "https://www.kkirukstudio.com/"}}</script>
 <script src="/ga.js"></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
       <div class="bigword" id="word" aria-live="off">Dusty</div>
       <p class="compare">Is the dust worse than yesterday?</p>
       <p class="sub">Ajaj is a Gulf weather app that puts dust and wind first. Open it and the answer is right there in big type, and whether it is worse or cleaner than yesterday at the same hour.</p>
-      <div class="cta"><a class="btn-soon" id="storeLink" href="#" aria-disabled="true">Coming soon to the App Store</a><span class="note">FREE · IPHONE</span></div>
+      <div class="cta"><a class="btn-soon" id="storeLink" href="https://apps.apple.com/app/id6830044801">Download on the App Store</a><span class="note">FREE · IPHONE</span></div>
     </div>
     <div class="phone"><img src="../assets/shot-en.png" alt="Ajaj main screen" width="900" height="1957"></div>
   </div>
@@ -66,7 +66,7 @@
 
 <section class="final"><div class="wrap">
   <h2>Dust and wind, <em>at a glance</em>.</h2>
-  <div class="cta"><a class="btn-soon" id="storeLink2" href="#" aria-disabled="true">Coming soon to the App Store</a></div>
+  <div class="cta"><a class="btn-soon" id="storeLink2" href="https://apps.apple.com/app/id6830044801">Download on the App Store</a></div>
 </div></section>
 
 <footer><div class="wrap">
@@ -80,14 +80,6 @@
 </div></footer>
 
 <script>
-  // After App Store approval, set the real URL (also set APP_STORE_URL in build.py)
-  const APP_STORE_URL = "";
-  if (APP_STORE_URL) {
-    for (const id of ["storeLink", "storeLink2"]) {
-      const a = document.getElementById(id);
-      a.href = APP_STORE_URL; a.textContent = "App Store"; a.removeAttribute("aria-disabled"); a.style.cursor = "pointer";
-    }
-  }
   const words = ["Clear", "Light dust", "Dusty", "Heavy dust", "Dust storm"];
   const colors = ["#9a9a8c", "#c9a766", "#B8792A", "#8f5a16", "#5e3a0c"];
   const el = document.getElementById("word");
