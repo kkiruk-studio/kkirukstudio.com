@@ -91,7 +91,7 @@
 
   <!-- 한국어 -->
   <div id="lang-ko" style="display:none;">
-    <p class="meta">시행일: 2026년 12월 24일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
+    <p class="meta">시행일: 2026년 12월 25일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
     <p class="intro">kkiruk studio(이하 "당사")는 아래 앱들을 운영하며, 이용자의 개인정보를 소중히 다룹니다. 본 방침은 아래 앱 모두에 적용됩니다.</p>
     <p class="tab-label">앱별로 보기</p>
     <div class="app-tabs">
@@ -389,10 +389,12 @@
       </div>
       <div class="app-block" data-app="everykeep">
         <p class="sub-label">everykeep</p>
-        <p>당사는 everykeep 이용자로부터 이름, 이메일, 계정, 위치와 같은 개인 식별 정보를 수집하지 않습니다. 광고 SDK, 분석 SDK, 외부 추적 도구, 계정 시스템, 당사 서버 연동이 모두 부재합니다.</p>
+        <p>당사는 everykeep 이용자로부터 이름, 이메일, 계정, 위치와 같은 개인 식별 정보를 수집하지 않습니다. 광고 SDK, 외부 추적 도구, 계정 시스템, 당사 서버 연동이 부재합니다. 앱 사용 통계는 아래 「사용 통계 (Firebase Analytics)」와 같이 익명으로만 수집됩니다.</p>
         <p>이용자가 입력한 제품 정보(이름, 제조사, 모델명, 시리얼 넘버, 구매처, 구매일, 교체·청소 주기, 보증 만료일, 정품 등록 정보, 메모)와 첨부한 사진(대표 사진·영수증·보증서·시리얼 라벨)은 기기 내 SwiftData 저장소 및 앱 컨테이너에만 저장되며, 당사 서버나 iCloud로 전송·동기화되지 않습니다. 앱을 삭제하면 보유한 모든 데이터(제품 기록, 첨부 사진, 설정, 온보딩 완료 플래그)가 함께 제거됩니다.</p>
+        <p class="sub-label">사용 통계 (Firebase Analytics)</p>
+        <p>다음 업데이트 버전(iOS·Android)부터, 앱 개선을 위해 비식별 사용 이벤트(항목 추가, 관리 완료, 미루기, 삭제, 알림 권한 응답, 알림·위젯으로 열기, 「다시 사기」 탭, 백업 내보내기·가져오기, 온보딩 완료)와 그 속성(관리 유형, 진입 경로, 지역 코드 등 정해진 선택지 값), 사용자 속성 2개(등록 항목 수 구간, 알림 사용 여부), SDK 가 자동 수집하는 정보(Firebase 가 발급하는 앱 인스턴스 ID, 기기 모델, OS 버전, 앱 버전, 언어, 대략적인 국가 등)를 Google Firebase Analytics 로 수집할 수 있습니다. 입력한 제품명·메모·시리얼 넘버·구매 정보·사진은 전송되지 않고 기기에만 저장됩니다. 이름·이메일 등 직접 식별 정보는 포함되지 않으며, 광고 식별자(IDFA·AAID)는 사용하지 않고 이용자를 추적하지 않으며, 데이터를 판매하거나 마케팅 목적으로 사용하지 않습니다. 통계 데이터의 보관 기간은 14개월(Google Analytics 4)입니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" class="email">Google 개인정보 보호방침</a>을 참고하세요.</p>
         <p class="sub-label">권한</p>
-        <p>교체·청소·보증 리마인더를 위한 알림 권한과, 영수증·보증서 등 첨부 시 사진 보관함 접근 권한을 사용자 동의 하에 사용합니다. 알림은 모두 기기 내에서만 처리되며 외부로 전송되지 않습니다. 권한은 iOS 설정에서 언제든지 변경할 수 있습니다.</p>
+        <p>교체·청소·보증 리마인더를 위한 알림 권한과, 영수증·보증서 등 첨부 시 사진 보관함 접근 권한을 사용자 동의 하에 사용합니다. 알림은 모두 기기 내에서만 처리되며 외부로 전송되지 않습니다. 권한은 iOS 설정에서 언제든지 변경할 수 있습니다. Android 에서는 사용 통계 전송을 위해 인터넷 권한을 사용합니다.</p>
       </div>
       <div class="app-block" data-app="salarycharm">
         <p class="sub-label">직장인 부적</p>
@@ -502,6 +504,7 @@
         <tr data-app="bahnlog"><td>Apple StoreKit</td><td>Bahnlog — Pro 구독 결제·영수증 검증</td></tr>
         <tr data-app="bahnlog"><td>Mapbox, Inc.</td><td>Bahnlog — 「전면 전망」(베타)의 위성 사진·지형 타일 제공 (IP 주소·요청 지도 영역 전달, 텔레메트리 기본 꺼짐)</td></tr>
         <tr data-app="bahnlog"><td>Google Firebase Analytics</td><td>Bahnlog — 비식별 사용 통계 (IDFA 미사용)</td></tr>
+        <tr data-app="everykeep"><td>Google Firebase Analytics</td><td>everykeep — 비식별 사용 통계 (IDFA·AAID 미사용)</td></tr>
         <tr data-app="talkmemo"><td>Notion API</td><td>Talk Memo — 사용자 자체 API 키로 메모 직접 전송 (사용자 명시적 선택 시)</td></tr>
         <tr data-app="catscute catspop"><td>Google LLC (Firebase, AdMob)</td><td>고양이는 정말 귀여워·팡팡 — 광고 제공 및 분석 (광고 식별자, 기기 정보, 사용 로그)</td></tr>
         <tr data-app="catscute catspop"><td>Meta Platforms, Inc. (Audience Network)</td><td>고양이는 정말 귀여워·팡팡 — 광고 제공 (광고 식별자, 기기 정보)</td></tr>
@@ -752,7 +755,7 @@
 
   <!-- English -->
   <div id="lang-en">
-    <p class="meta">Effective: December 24, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
+    <p class="meta">Effective: December 25, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
     <p class="intro">kkiruk studio ("we") operates the apps listed below and is committed to protecting your privacy. This policy applies to all apps listed.</p>
     <p class="tab-label">Filter by app</p>
     <div class="app-tabs">
@@ -1050,10 +1053,12 @@
       </div>
       <div class="app-block" data-app="everykeep">
         <p class="sub-label">everykeep</p>
-        <p>We do not collect personally identifying information — such as name, email, account, or location — from everykeep users. There is no advertising SDK, no analytics SDK, no external tracking, no account system, and no integration with our servers.</p>
+        <p>We do not collect personally identifying information — such as name, email, account, or location — from everykeep users. There is no advertising SDK, no external tracking, no account system, and no integration with our servers. App usage statistics are collected only anonymously, as described under "Usage analytics (Firebase Analytics)" below.</p>
         <p>The product details you enter (name, brand, model, serial number, store, purchase date, replacement/cleaning cycle, warranty end date, registration info, notes) and the photos you attach (main photo, receipt, warranty card, serial label) are stored only in the on-device SwiftData store and app container, and are never transmitted to our servers or synced to iCloud. When you uninstall the app, all data it holds (product records, attached photos, settings, the onboarding-completion flag) is removed.</p>
+        <p class="sub-label">Usage analytics (Firebase Analytics)</p>
+        <p>Starting with the next app update (iOS and Android), to improve the app we may collect non-identifying usage events (adding an item, completing upkeep, snoozing, deleting, responding to the notification permission prompt, opening the app from a notification or widget, tapping "Buy again", exporting or importing a backup, and completing onboarding) and their properties (predefined values such as upkeep type, entry point, and region code), two user properties (a range for the number of registered items and whether notifications are on), and information collected automatically by the SDK (the app instance ID issued by Firebase, device model, OS version, app version, language, approximate country, and the like) via Google Firebase Analytics. Product names, notes, serial numbers, purchase details, and photos you enter are not transmitted and are stored only on your device. No directly identifying information such as name or email is included, we do not use the advertising identifier (IDFA/AAID) or track you, and we do not sell the data or use it for marketing. Analytics data is retained for 14 months (Google Analytics 4). See the <a href="https://policies.google.com/privacy" target="_blank" class="email">Google Privacy Policy</a> for details.</p>
         <p class="sub-label">Permissions</p>
-        <p>With your consent, the app uses notification permission for replacement, cleaning, and warranty reminders, and photo library access when you attach images such as receipts or warranty cards. All notifications are processed entirely on-device and are never transmitted externally. You can change permissions anytime in iOS Settings.</p>
+        <p>With your consent, the app uses notification permission for replacement, cleaning, and warranty reminders, and photo library access when you attach images such as receipts or warranty cards. All notifications are processed entirely on-device and are never transmitted externally. You can change permissions anytime in iOS Settings. On Android, the app uses the internet permission to send usage statistics.</p>
       </div>
       <div class="app-block" data-app="salarycharm">
         <p class="sub-label">Salary Charm</p>
@@ -1163,6 +1168,7 @@
         <tr data-app="bahnlog"><td>Apple StoreKit</td><td>Bahnlog — Pro subscription payments &amp; receipt validation</td></tr>
         <tr data-app="bahnlog"><td>Mapbox, Inc.</td><td>Bahnlog — satellite imagery and terrain tiles for the Flyover (beta) (IP address and requested map area are sent; telemetry off by default)</td></tr>
         <tr data-app="bahnlog"><td>Google Firebase Analytics</td><td>Bahnlog — non-identifying usage analytics (no IDFA)</td></tr>
+        <tr data-app="everykeep"><td>Google Firebase Analytics</td><td>everykeep — non-identifying usage analytics (no IDFA/AAID)</td></tr>
         <tr data-app="talkmemo"><td>Notion API</td><td>Talk Memo — direct memo transfer using your own API key (only on explicit user action)</td></tr>
         <tr data-app="catscute catspop"><td>Google LLC (Firebase, AdMob)</td><td>Cats are Cute / Pop Time! — ad serving and analytics (ad identifiers, device info, usage logs)</td></tr>
         <tr data-app="catscute catspop"><td>Meta Platforms, Inc. (Audience Network)</td><td>Cats are Cute / Pop Time! — ad serving (ad identifiers, device info)</td></tr>
