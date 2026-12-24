@@ -91,7 +91,7 @@
 
   <!-- 한국어 -->
   <div id="lang-ko" style="display:none;">
-    <p class="meta">시행일: 2026년 12월 23일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
+    <p class="meta">시행일: 2026년 12월 24일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
     <p class="intro">kkiruk studio(이하 "당사")는 아래 앱들을 운영하며, 이용자의 개인정보를 소중히 다룹니다. 본 방침은 아래 앱 모두에 적용됩니다.</p>
     <p class="tab-label">앱별로 보기</p>
     <div class="app-tabs">
@@ -263,9 +263,9 @@
       <div class="app-block" data-app="raillog">
         <p class="sub-label">레일로그 (Raillog)</p>
         <p>당사는 레일로그 이용자로부터 이름·이메일·계정과 같은 개인 식별 정보를 수집하지 않습니다. 광고 SDK, 외부 추적 도구, 계정 시스템, 당사 서버 연동이 모두 부재합니다.</p>
-        <p>이용자가 앱에서 생성하는 데이터(역 방문 기록과 방문 일시, 메모, 승차 기록, 즐겨찾기 노선, 완주 상태, 차량 도감 기록, 사용자가 추가한 촬영지의 좌표·제목·메모, 정렬·표시 등 UI 환경설정, 온보딩 완료 플래그)는 기기 내 SwiftData 저장소 및 UserDefaults 에 저장됩니다. 같은 Apple ID 로 로그인된 다른 기기로 자동 동기화하기 위해 방문 기록·즐겨찾기·메모 등 핵심 데이터는 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 동기화 데이터는 Apple iCloud 인프라에 저장되며 당사 서버를 거치지 않습니다. iCloud 동기화는 iOS 설정 &gt; Apple ID &gt; iCloud &gt; 레일로그 에서 끌 수 있습니다.</p>
+        <p>이용자가 앱에서 생성하는 데이터(역 방문 기록과 방문 일시, 메모, 승차 기록, 즐겨찾기 노선, 완주 상태, 차량 도감 기록, 사용자가 추가한 촬영지의 좌표·제목·메모, 정렬·표시 등 UI 환경설정, 온보딩 완료 플래그)는 기기 내 SwiftData 저장소 및 UserDefaults 에 저장됩니다. 같은 Apple ID 로 로그인된 다른 기기로 자동 동기화하기 위해 방문 기록·승차 기록·메모 등 핵심 데이터는 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 즐겨찾기는 iCloud 로 동기화되지 않고 기기에만 저장됩니다. 동기화 데이터는 Apple iCloud 인프라에 저장되며 당사 서버를 거치지 않습니다. iCloud 동기화는 iOS 설정 &gt; Apple ID &gt; iCloud &gt; 레일로그 에서 끌 수 있습니다.</p>
         <p class="sub-label">사진</p>
-        <p>역 방문 기록이나 촬영지에 첨부하는 사진은 <strong>기기 내 로컬 저장소(앱 Documents 디렉토리)에만 저장</strong>되며, CloudKit 데이터베이스나 당사 서버로 전송되지 않습니다. 사진은 저장 시점에 장변 2048px 기준으로 다운스케일되어 JPEG로 저장됩니다. 사진 촬영·추가 시 카메라 및 사진 보관함 접근 권한을 사용자 동의 하에 요청합니다.</p>
+        <p>역 방문 기록이나 촬영지에 첨부하는 사진은 <strong>기기 내 로컬 저장소(앱 Documents 디렉토리)에 저장</strong>됩니다. iCloud 동기화를 사용하는 경우, 같은 Apple ID 의 다른 기기에서도 사진을 볼 수 있도록 사진 파일이 이용자의 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 사진은 당사 서버로 전송되지 않으며 당사는 이를 열람할 수 없습니다. 앱 설정의 iCloud 동기화 화면에서 Wi-Fi 연결 시에만 사진을 동기화하도록 설정할 수 있습니다. 사진은 저장 시점에 장변 2048px 기준으로 다운스케일되어 JPEG로 저장됩니다. 사진 촬영·추가 시 카메라 및 사진 보관함 접근 권한을 사용자 동의 하에 요청합니다.</p>
         <p class="sub-label">위치 정보</p>
         <p>지도 화면에서 현재 위치 표시·주변 역 찾기 기능을 사용자가 사용할 때만 CoreLocation 으로 위치를 요청합니다. 위치 정보는 지도 이동·주변 역 검색 목적으로만 일시적으로 사용되며 기기 외부에 저장되거나 전송되지 않습니다. 백그라운드 위치 추적은 사용하지 않으며, 위치 권한은 iOS 설정에서 언제든지 변경할 수 있습니다.</p>
         <p class="sub-label">지도 및 전면 전망(베타)</p>
@@ -302,11 +302,11 @@
       <div class="app-block" data-app="twraillog">
         <p class="sub-label">鐵道誌 (Taiwan Rail Log)</p>
         <p>당사는 鐵道誌 이용자로부터 이름·이메일·계정과 같은 개인 식별 정보를 수집하지 않습니다. 광고 SDK, 외부 추적 도구, 계정 시스템, 당사 서버 연동이 모두 부재합니다.</p>
-        <p>이용자가 앱에서 생성하는 데이터(역 방문 기록과 방문 일시, 메모, 승차 기록, 즐겨찾기 노선, 완주 상태, 차량 도감 기록, 사용자가 추가한 촬영지의 좌표·제목·메모, 지역 순서 등 UI 환경설정, 온보딩 완료 플래그)는 기기 내 SwiftData 저장소 및 UserDefaults 에 저장됩니다. 같은 Apple ID 로 로그인된 다른 기기로 자동 동기화하기 위해 방문 기록·즐겨찾기·메모 등 핵심 데이터는 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 동기화 데이터는 Apple iCloud 인프라에 저장되며 당사 서버를 거치지 않습니다. iCloud 동기화는 iOS 설정 &gt; Apple ID &gt; iCloud &gt; 鐵道誌 에서 끌 수 있습니다.</p>
+        <p>이용자가 앱에서 생성하는 데이터(역 방문 기록과 방문 일시, 메모, 승차 기록, 즐겨찾기 노선, 완주 상태, 차량 도감 기록, 사용자가 추가한 촬영지의 좌표·제목·메모, 지역 순서 등 UI 환경설정, 온보딩 완료 플래그)는 기기 내 SwiftData 저장소 및 UserDefaults 에 저장됩니다. 같은 Apple ID 로 로그인된 다른 기기로 자동 동기화하기 위해 방문 기록·승차 기록·메모 등 핵심 데이터는 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 즐겨찾기는 iCloud 로 동기화되지 않고 기기에만 저장됩니다. 동기화 데이터는 Apple iCloud 인프라에 저장되며 당사 서버를 거치지 않습니다. iCloud 동기화는 iOS 설정 &gt; Apple ID &gt; iCloud &gt; 鐵道誌 에서 끌 수 있습니다.</p>
         <p class="sub-label">노선·역 데이터</p>
         <p>앱에 수록된 노선·역·선로 정보는 대만 정부 공개 데이터(臺鐵 車站基本資料, 政府資料開放授權條款 第1版)와 OpenStreetMap(© OpenStreetMap contributors, ODbL)을 가공해 앱 번들에 포함한 것입니다. 앱 실행 중 대만 정부나 철도 운영사 서버로 이용자 정보를 전송하지 않으며, 당사는 臺鐵·台灣高鐵 및 각 捷運 운영사와 제휴 관계가 없습니다.</p>
         <p class="sub-label">사진</p>
-        <p>역 방문 기록이나 촬영지에 첨부하는 사진은 <strong>기기 내 로컬 저장소(앱 Documents 디렉토리)에만 저장</strong>되며, CloudKit 데이터베이스나 당사 서버로 전송되지 않습니다. 사진은 저장 시점에 장변 2048px 기준으로 다운스케일되어 JPEG로 저장됩니다. 사진 촬영·추가 시 카메라 및 사진 보관함 접근 권한을 사용자 동의 하에 요청합니다.</p>
+        <p>역 방문 기록이나 촬영지에 첨부하는 사진은 <strong>기기 내 로컬 저장소(앱 Documents 디렉토리)에 저장</strong>됩니다. iCloud 동기화를 사용하는 경우, 같은 Apple ID 의 다른 기기에서도 사진을 볼 수 있도록 사진 파일이 이용자의 Apple iCloud 계정 내 private CloudKit 데이터베이스에도 저장됩니다. 사진은 당사 서버로 전송되지 않으며 당사는 이를 열람할 수 없습니다. 앱 설정의 iCloud 동기화 화면에서 Wi-Fi 연결 시에만 사진을 동기화하도록 설정할 수 있습니다. 사진은 저장 시점에 장변 2048px 기준으로 다운스케일되어 JPEG로 저장됩니다. 사진 촬영·추가 시 카메라 및 사진 보관함 접근 권한을 사용자 동의 하에 요청합니다.</p>
         <p class="sub-label">위치 정보</p>
         <p>지도 화면에서 현재 위치 표시·주변 역 찾기 기능을 사용자가 사용할 때만 CoreLocation 으로 위치를 요청합니다. 위치 정보는 지도 이동·주변 역 검색 목적으로만 일시적으로 사용되며 기기 외부에 저장되거나 전송되지 않습니다. 백그라운드 위치 추적은 사용하지 않으며, 위치 권한은 iOS 설정에서 언제든지 변경할 수 있습니다.</p>
         <p class="sub-label">지도 및 前面展望(베타)</p>
@@ -467,7 +467,7 @@
         <tr data-app="tetsulog"><td>Apple MapKit</td><td>테츠로그 — 앱 내 지도 화면 표시</td></tr>
         <tr data-app="tetsulog"><td>Mapbox, Inc.</td><td>테츠로그 — 「3D 상공 비행」(베타)의 위성 사진·지형 타일 제공 (IP 주소·요청 지도 영역 전달, 텔레메트리 기본 꺼짐)</td></tr>
         <tr data-app="tetsulog"><td>Google Firebase Analytics</td><td>테츠로그 — 비식별 사용 통계 (IDFA 미사용)</td></tr>
-        <tr data-app="raillog"><td>Apple iCloud (CloudKit)</td><td>레일로그 — 같은 Apple ID 기기 간 방문 기록·즐겨찾기·메모 동기화</td></tr>
+        <tr data-app="raillog"><td>Apple iCloud (CloudKit)</td><td>레일로그 — 같은 Apple ID 기기 간 방문 기록·승차 기록·메모·사진 동기화 (즐겨찾기는 기기에만 저장)</td></tr>
         <tr data-app="raillog"><td>Apple Core Location</td><td>레일로그 — 현재 위치 표시·주변 역 찾기 사용 시 위치 일시 조회</td></tr>
         <tr data-app="raillog"><td>Apple MapKit</td><td>레일로그 — 앱 내 지도 화면 표시</td></tr>
         <tr data-app="raillog"><td>Apple StoreKit</td><td>레일로그 — Pro 구독·평생 이용권 결제·영수증 검증</td></tr>
@@ -480,7 +480,7 @@
         <tr data-app="nycsubwaylog"><td>Apple MapKit</td><td>NYC Subway Log — 앱 내 지도 화면 표시</td></tr>
         <tr data-app="nycsubwaylog"><td>Mapbox, Inc.</td><td>NYC Subway Log — 「Cab View」(베타)의 위성 사진·지형 타일 제공 (IP 주소·요청 지도 영역 전달, 텔레메트리 기본 꺼짐)</td></tr>
         <tr data-app="nycsubwaylog"><td>Google Firebase Analytics</td><td>NYC Subway Log — 비식별 사용 통계 (IDFA 미사용)</td></tr>
-        <tr data-app="twraillog"><td>Apple iCloud (CloudKit)</td><td>鐵道誌 — 같은 Apple ID 기기 간 방문 기록·즐겨찾기·메모 동기화</td></tr>
+        <tr data-app="twraillog"><td>Apple iCloud (CloudKit)</td><td>鐵道誌 — 같은 Apple ID 기기 간 방문 기록·승차 기록·메모·사진 동기화 (즐겨찾기는 기기에만 저장)</td></tr>
         <tr data-app="twraillog"><td>Apple Core Location</td><td>鐵道誌 — 현재 위치 표시·주변 역 찾기 사용 시 위치 일시 조회</td></tr>
         <tr data-app="twraillog"><td>Apple MapKit</td><td>鐵道誌 — 앱 내 지도 화면 표시</td></tr>
         <tr data-app="twraillog"><td>Apple StoreKit</td><td>鐵道誌 — Pro 구독·평생 이용권 결제·영수증 검증</td></tr>
@@ -752,7 +752,7 @@
 
   <!-- English -->
   <div id="lang-en">
-    <p class="meta">Effective: December 23, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
+    <p class="meta">Effective: December 24, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
     <p class="intro">kkiruk studio ("we") operates the apps listed below and is committed to protecting your privacy. This policy applies to all apps listed.</p>
     <p class="tab-label">Filter by app</p>
     <div class="app-tabs">
@@ -924,9 +924,9 @@
       <div class="app-block" data-app="raillog">
         <p class="sub-label">Raillog (레일로그)</p>
         <p>We do not collect personally identifying information such as your name, email address, or account from Raillog users. There are no advertising SDKs, external tracking tools, account system, or any connection to our own servers.</p>
-        <p>Data you create in the app (station visit records and visit dates, notes, ride records, favorite lines, completion status, rolling-stock catalog records, coordinates/titles/notes of photo spots you add, UI preferences such as sorting and display, and the onboarding completion flag) is stored in on-device SwiftData storage and UserDefaults. To sync automatically to your other devices signed in with the same Apple ID, core data such as visit records, favorites, and notes is also stored in a private CloudKit database within your Apple iCloud account. Synced data resides in Apple's iCloud infrastructure and never passes through our servers. You can turn off iCloud sync in iOS Settings &gt; Apple ID &gt; iCloud &gt; Raillog.</p>
+        <p>Data you create in the app (station visit records and visit dates, notes, ride records, favorite lines, completion status, rolling-stock catalog records, coordinates/titles/notes of photo spots you add, UI preferences such as sorting and display, and the onboarding completion flag) is stored in on-device SwiftData storage and UserDefaults. To sync automatically to your other devices signed in with the same Apple ID, core data such as visit records, ride records, and notes is also stored in a private CloudKit database within your Apple iCloud account. Favorites are not synced to iCloud and are stored only on your device. Synced data resides in Apple's iCloud infrastructure and never passes through our servers. You can turn off iCloud sync in iOS Settings &gt; Apple ID &gt; iCloud &gt; Raillog.</p>
         <p class="sub-label">Photos</p>
-        <p>Photos attached to station visit records or photo spots are <strong>stored only in on-device local storage (the app's Documents directory)</strong> and are never sent to the CloudKit database or our servers. Photos are downscaled to a 2048px long edge and saved as JPEG at save time. Camera and photo library access are requested with your consent when you take or add a photo.</p>
+        <p>Photos attached to station visit records or photo spots are <strong>stored in local device storage</strong> (the app's Documents directory). If you use iCloud sync, the photo files are also stored in the private CloudKit database of your Apple iCloud account so that they appear on your other devices signed in to the same Apple ID. Photos are never sent to our servers and we cannot access them. You can restrict photo sync to Wi-Fi from the iCloud sync screen in the app's settings. Photos are downscaled to a 2048px long edge and saved as JPEG at save time. Camera and photo library access are requested with your consent when you take or add a photo.</p>
         <p class="sub-label">Location</p>
         <p>Location is requested through Core Location only when you use the "my location" / nearby-station features on the map screen. It is used transiently to move the map and search for nearby stations, and is never stored or transmitted off your device. No background location tracking is used, and you can change the location permission at any time in iOS Settings.</p>
         <p class="sub-label">Maps and Cab View (beta)</p>
@@ -963,11 +963,11 @@
       <div class="app-block" data-app="twraillog">
         <p class="sub-label">Taiwan Rail Log (鐵道誌)</p>
         <p>We do not collect personally identifying information such as your name, email address, or account from Taiwan Rail Log users. There are no advertising SDKs, external tracking tools, account system, or any connection to our own servers.</p>
-        <p>Data you create in the app (station visit records and visit dates, notes, ride records, favorite lines, completion status, rolling-stock catalog records, coordinates/titles/notes of photo spots you add, UI preferences such as region order, and the onboarding completion flag) is stored in on-device SwiftData storage and UserDefaults. To sync automatically to your other devices signed in with the same Apple ID, core data such as visit records, favorites, and notes is also stored in a private CloudKit database within your Apple iCloud account. Synced data resides in Apple's iCloud infrastructure and never passes through our servers. You can turn off iCloud sync in iOS Settings &gt; Apple ID &gt; iCloud &gt; 鐵道誌.</p>
+        <p>Data you create in the app (station visit records and visit dates, notes, ride records, favorite lines, completion status, rolling-stock catalog records, coordinates/titles/notes of photo spots you add, UI preferences such as region order, and the onboarding completion flag) is stored in on-device SwiftData storage and UserDefaults. To sync automatically to your other devices signed in with the same Apple ID, core data such as visit records, ride records, and notes is also stored in a private CloudKit database within your Apple iCloud account. Favorites are not synced to iCloud and are stored only on your device. Synced data resides in Apple's iCloud infrastructure and never passes through our servers. You can turn off iCloud sync in iOS Settings &gt; Apple ID &gt; iCloud &gt; 鐵道誌.</p>
         <p class="sub-label">Line and station data</p>
         <p>Line, station, and track data shipped with the app is derived from Taiwan government open data (TRA station data, Open Government Data License, version 1.0) and OpenStreetMap (© OpenStreetMap contributors, ODbL), bundled into the app. No user information is sent to government or railway operator servers while you use the app. We are not affiliated with TRA, Taiwan High Speed Rail, or any metro operator.</p>
         <p class="sub-label">Photos</p>
-        <p>Photos attached to station visit records or photo spots are <strong>stored only in on-device local storage (the app's Documents directory)</strong> and are never sent to the CloudKit database or our servers. Photos are downscaled to a 2048px long edge and saved as JPEG at save time. Camera and photo library access are requested with your consent when you take or add a photo.</p>
+        <p>Photos attached to station visit records or photo spots are <strong>stored in local device storage</strong> (the app's Documents directory). If you use iCloud sync, the photo files are also stored in the private CloudKit database of your Apple iCloud account so that they appear on your other devices signed in to the same Apple ID. Photos are never sent to our servers and we cannot access them. You can restrict photo sync to Wi-Fi from the iCloud sync screen in the app's settings. Photos are downscaled to a 2048px long edge and saved as JPEG at save time. Camera and photo library access are requested with your consent when you take or add a photo.</p>
         <p class="sub-label">Location</p>
         <p>Location is requested through Core Location only when you use the "my location" / nearby-station features on the map screen. It is used transiently to move the map and search for nearby stations, and is never stored or transmitted off your device. No background location tracking is used, and you can change the location permission at any time in iOS Settings.</p>
         <p class="sub-label">Maps and 前面展望 / Cab View (beta)</p>
@@ -1128,7 +1128,7 @@
         <tr data-app="tetsulog"><td>Apple MapKit</td><td>Tetsulog — rendering the in-app map screen</td></tr>
         <tr data-app="tetsulog"><td>Mapbox, Inc.</td><td>Tetsulog — satellite imagery and terrain tiles for the "3D flyover" (beta) (IP address and requested map area are sent; telemetry off by default)</td></tr>
         <tr data-app="tetsulog"><td>Google Firebase Analytics</td><td>Tetsulog — non-identifying usage analytics (no IDFA)</td></tr>
-        <tr data-app="raillog"><td>Apple iCloud (CloudKit)</td><td>Raillog — visit records, favorites, and notes sync across devices on the same Apple ID</td></tr>
+        <tr data-app="raillog"><td>Apple iCloud (CloudKit)</td><td>Raillog — visit records, ride records, notes, and photos sync across devices on the same Apple ID (favorites are stored only on your device)</td></tr>
         <tr data-app="raillog"><td>Apple Core Location</td><td>Raillog — transient location lookup when you use "my location" / nearby stations</td></tr>
         <tr data-app="raillog"><td>Apple MapKit</td><td>Raillog — rendering the in-app map screen</td></tr>
         <tr data-app="raillog"><td>Apple StoreKit</td><td>Raillog — Pro subscription / lifetime purchase &amp; receipt validation</td></tr>
@@ -1141,7 +1141,7 @@
         <tr data-app="nycsubwaylog"><td>Apple MapKit</td><td>NYC Subway Log — rendering the in-app map screen</td></tr>
         <tr data-app="nycsubwaylog"><td>Mapbox, Inc.</td><td>NYC Subway Log — satellite imagery and terrain tiles for "Cab View" (beta) (IP address and requested map area are sent; telemetry off by default)</td></tr>
         <tr data-app="nycsubwaylog"><td>Google Firebase Analytics</td><td>NYC Subway Log — non-identifying usage analytics (no IDFA)</td></tr>
-        <tr data-app="twraillog"><td>Apple iCloud (CloudKit)</td><td>Taiwan Rail Log — visit records, favorites, and notes sync across devices on the same Apple ID</td></tr>
+        <tr data-app="twraillog"><td>Apple iCloud (CloudKit)</td><td>Taiwan Rail Log — visit records, ride records, notes, and photos sync across devices on the same Apple ID (favorites are stored only on your device)</td></tr>
         <tr data-app="twraillog"><td>Apple Core Location</td><td>Taiwan Rail Log — transient location lookup when you use "my location" / nearby stations</td></tr>
         <tr data-app="twraillog"><td>Apple MapKit</td><td>Taiwan Rail Log — rendering the in-app map screen</td></tr>
         <tr data-app="twraillog"><td>Apple StoreKit</td><td>Taiwan Rail Log — Pro subscription / lifetime purchase &amp; receipt validation</td></tr>
