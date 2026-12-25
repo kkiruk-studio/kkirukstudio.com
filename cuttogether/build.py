@@ -49,7 +49,7 @@ LOCALES = {
         "feats": [
             ["Nothing leaves your phone", "Detection and background removal run on device. No upload, no account, no analytics."],
             ["Die-cut sticker edges", "A white, cream, ink or terracotta outline traces each cut-out — or none at all."],
-            ["Four papers", "White, cream, ink and kraft, plus a transparent export for putting people anywhere."],
+            ["Sixteen papers", "Six are free (white, cream, ink, kraft, dots and stripes) and ten more come with Pro, plus a transparent export for putting people anywhere."],
             ["Dated from the photos", "The handwritten caption reads the capture date out of the photos themselves."],
             ["Your poster library", "Every poster you share is kept, ready to re-share or delete."],
             ["Five languages", "English, 한국어, 日本語, Traditional and Simplified Chinese (繁體中文, 简体中文) — each with its own display and handwriting type."],
@@ -90,7 +90,7 @@ LOCALES = {
         "feats": [
             ["사진은 기기 밖으로 안 나갑니다", "인물 검출과 배경 제거 모두 기기 안에서. 업로드도, 계정도, 분석 도구도 없습니다."],
             ["다이컷 스티커 테두리", "흰색·크림·잉크·테라코타 중에서 누끼 외곽선을 고르거나, 아예 없이."],
-            ["종이 4종", "화이트·크림·잉크·크라프트, 그리고 어디든 붙일 수 있는 투명 배경 내보내기."],
+            ["종이 16종", "무료 6종(화이트·크림·잉크·크라프트·도트·줄무늬)에 Pro 10종, 그리고 어디든 붙일 수 있는 투명 배경 내보내기."],
             ["날짜는 사진에서", "손글씨 캡션의 날짜를 사진의 촬영 정보에서 바로 읽어옵니다."],
             ["포스터 보관함", "공유한 포스터는 전부 보관돼요. 다시 공유하거나 지우면 됩니다."],
             ["5개 언어", "English, 한국어, 日本語, 繁體中文, 简体中文 — 언어마다 어울리는 제목·손글씨 폰트까지."],
@@ -131,7 +131,7 @@ LOCALES = {
         "feats": [
             ["写真は端末から出ません", "人物検出も背景除去も端末内で完結。アップロードもアカウントも解析ツールもありません。"],
             ["ダイカット風のふち", "ホワイト・クリーム・インク・テラコッタから枠を選択。なしにもできます。"],
-            ["4種類の紙", "ホワイト・クリーム・インク・クラフト、そしてどこにでも貼れる透明背景の書き出し。"],
+            ["16種類の紙", "無料の6種類（ホワイト・クリーム・インク・クラフト・ドット・ストライプ）にProの10種類、そしてどこにでも貼れる透明背景の書き出し。"],
             ["日付は写真から", "手書き風キャプションの日付を、写真の撮影情報から自動で読み取ります。"],
             ["ポスターライブラリ", "シェアしたポスターは保存され、再シェアも削除も自由です。"],
             ["5言語対応", "English、한국어、日本語、繁體中文、简体中文 — 言語ごとに見出しと手書きの書体まで。"],
@@ -172,7 +172,7 @@ LOCALES = {
         "feats": [
             ["照片不會離開你的手機", "人物偵測與去背都在裝置上完成。不上傳、不需帳號、沒有分析工具。"],
             ["模切貼紙外框", "白色、奶油色、墨色或陶土色的外框，也可以完全不加。"],
-            ["四種紙張", "白色、奶油色、墨色與牛皮紙，還有可以貼到任何地方的透明背景匯出。"],
+            ["十六種紙張", "免費六種（白色、奶油色、墨色、牛皮紙、圓點、條紋），Pro 再加十種，還有可以貼到任何地方的透明背景匯出。"],
             ["日期來自照片", "手寫風說明文字的日期，直接讀自照片的拍攝資訊。"],
             ["海報收藏庫", "分享過的海報都會保存，隨時可以再分享或刪除。"],
             ["五種語言", "English、한국어、日本語、繁體中文、簡體中文 — 每種語言都有合適的標題與手寫字體。"],
@@ -213,7 +213,7 @@ LOCALES = {
         "feats": [
             ["照片不会离开你的手机", "人物侦测与去背都在设备上完成。不上传、不需账号、没有分析工具。"],
             ["模切贴纸外框", "白色、奶油色、墨色或陶土色的外框，也可以完全不加。"],
-            ["四种纸张", "白色、奶油色、墨色与牛皮纸，还有可以贴到任何地方的透明背景导出。"],
+            ["十六种纸张", "免费六种（白色、奶油色、墨色、牛皮纸、圆点、条纹），Pro 再加十种，还有可以贴到任何地方的透明背景导出。"],
             ["日期来自照片", "手写风说明文字的日期，直接读自照片的拍摄信息。"],
             ["海报收藏库", "分享过的海报都会保存，随时可以再分享或删除。"],
             ["五种语言", "English、한국어、日本语、繁体中文、简体中文 — 每种语言都有合适的标题与手写字体。"],
