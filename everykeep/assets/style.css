@@ -192,6 +192,7 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
 section { padding: 88px 0; }
 section h2 { font-size: clamp(26px, 3.5vw, 39px); font-weight: 900; letter-spacing: -0.015em; margin: 22px 0 14px; word-break: keep-all; }
 section h2 em { font-style: normal; color: var(--accent-deep); }
+.nb { display: inline-block; }
 section .lede { color: var(--ink2); max-width: 40em; font-size: 17px; word-break: keep-all; }
 
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 48px; }
@@ -271,6 +272,7 @@ footer .links { display: flex; gap: 22px; flex-wrap: wrap; }
 footer a { color: #b9ac93; text-decoration: none; }
 footer a:hover { color: #fff; }
 
+@media (min-width: 861px) { :lang(ja) .hero h1 { font-size: min(48px, 4.1vw); } }
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; gap: 12px; }
   .hero .wrap { padding-top: 28px; }
