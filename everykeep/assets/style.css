@@ -287,4 +287,5 @@ footer a:hover { color: #fff; }
   .g-tag img { width: 38px; height: 38px; }
   .growth-strip { gap: 4px; }
   .g-arrow { margin-bottom: 16px; font-size: 12px; }
+  :lang(ja) .hero h1, :lang(ja) section h2 { overflow-wrap: anywhere; }
 }
