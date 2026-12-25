@@ -32,7 +32,7 @@ SUMMARIES = {
  'quote2048': ('명언 2048', '2048 타일을 합치며 명언과 작가 컬렉션을 모으는 문장 수집 퍼즐 게임입니다.', 'Quote 2048 combines the 2048 tile puzzle with collecting quotations and author collections.'),
  'salarycharm': ('직장인 부적', '출근길과 회사생활에 웃음과 응원을 전하는 부적을 받는 앱입니다.', 'Salary Charm offers playful charms and encouragement for everyday working life.'),
  'newsmaker': ('속보메이커', '헤드라인에 테마와 폰트를 입혀 공유용 속보 짤 이미지를 만드는 앱입니다.', 'NewsMaker turns a headline into a shareable breaking-news meme with themes and fonts.'),
- 'everykeep': ('everykeep', '필터 교체, 청소 주기, 보증기간 등 잊기 쉬운 물건 관리 일정을 기록하고 알림을 받는 앱입니다.', 'everykeep tracks home maintenance such as filter replacements, cleaning cycles and warranties, and reminds you when upkeep is due.'),
+ 'everykeep': ('everykeep', '필터 교체, 청소 주기, 보증기간, 자동차 소모품 등 잊기 쉬운 살림·자동차 관리 일정을 기록하고 알림을 받는 앱입니다.', 'everykeep tracks home and car upkeep such as filter replacements, cleaning cycles, warranties and engine oil changes, and reminds you when it is due.'),
  'cuttogether': ('CutTogether', '사진 속 사람을 기기 안에서 오려내 한 장의 스크랩북 포스터로 모으는 사진 콜라주 앱입니다. 계정이나 사진 업로드가 필요하지 않습니다.', 'CutTogether cuts people out of photos on your device and gathers them into a scrapbook poster, without an account or photo uploads.'),
  'capbox': ('CapBox', '스크린샷을 한 장씩 넘기며 폴더로 정리하고, 필요 없는 건 휴지통으로 지우며, 사진 속 글자로 검색하는 iPhone 앱입니다. 모든 처리는 기기 안에서 이루어지며 무료이고 인앱결제가 없습니다.', 'CapBox is an iPhone app that sorts screenshots into folders one swipe at a time, clears the ones you do not need to the trash, and searches the text inside your photos. Everything runs on-device, it is free and has no in-app purchases.'),
 }
