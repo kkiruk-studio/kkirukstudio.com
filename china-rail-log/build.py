@@ -22,7 +22,7 @@ BASE_URL = "https://www.kkirukstudio.com/china-rail-log/"
 
 # Fill in after App Store approval. While empty, both badges render as a
 # non-clickable "coming soon" pill.
-APP_STORE_URL = ""
+APP_STORE_URL = "https://apps.apple.com/app/id6850561909"
 
 MAIL = "kkirukstudio.help@gmail.com"
 PRIVACY_URL = "https://www.kkirukstudio.com/legal/privacy/"
