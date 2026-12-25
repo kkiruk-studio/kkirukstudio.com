@@ -21,7 +21,7 @@ SITE = "https://www.kkirukstudio.com/everykeep/"
 URL = SITE + "ko/cycle/"
 OG_IMAGE = SITE + "og.png"
 TITLE = "교체 주기 총정리 — 칫솔부터 에어컨 필터까지 한눈에 | everykeep"
-DESC = "칫솔·수세미 교체 주기, 에어컨·공기청정기 필터 교체 주기, 가습기·세탁기 청소 주기를 출처와 함께 한 표로 정리했어요."
+DESC = "칫솔·수세미 교체 주기, 에어컨·공기청정기 필터 교체 주기, 가습기·세탁기 청소 주기를 한 표로 정리했어요."
 REL = "../../"
 
 # (데이터의 room, 섹션 제목, 앵커)
@@ -43,16 +43,6 @@ BUCKETS = [
     ("6개월~1년", "", 365),
     ("그 이상", "", None),
 ]
-
-# 출처는 기본적으로 앞에서부터 발행처가 겹치지 않게 2개. 아래 품목은 앞 2개만으로는
-# 표의 주기 범위가 뒷받침되지 않아 sources 의 index 를 직접 고른다.
-SOURCE_PICK = {
-    "aircon-filter-cleaning": (0, 2),  # 4주
-    "air-purifier-hepa": (0, 2),       # 6개월
-    "humidifier-cleaning": (0, 1),     # 1주
-    "car-cabin-filter": (0, 2),        # 15,000km
-}
-
 
 def build_constants(*names):
     tree = ast.parse((ROOT / "build.py").read_text(encoding="utf-8"))
@@ -77,22 +67,6 @@ def cta(suffix):
 </div>"""
 
 
-def source_links(item):
-    sources = item["sources"]
-    if item["id"] in SOURCE_PICK:
-        picked = [sources[i] for i in SOURCE_PICK[item["id"]]]
-    else:
-        by_publisher = {}
-        for s in sources:
-            by_publisher.setdefault(s["publisher"], s)
-        picked = list(by_publisher.values())[:2]
-    return "".join(
-        f'<li><a href="{escape(s["url"])}" target="_blank" rel="noopener nofollow">{escape(s["publisher"])}'
-        f'<span class="sr"> ({escape(item["name_ko"])} 출처, 새 탭)</span></a></li>'
-        for s in picked
-    )
-
-
 def row(item):
     variance = f'<span class="variance">{escape(item["variance_ko"])}</span>' if item.get("variance_ko") else ""
     # 제휴 가입 후: item["repurchasable"] 인 행은 여기서 item["shop_query_ko"] 로 구매 링크를 만들어
@@ -102,18 +76,17 @@ def row(item):
 <td role="cell" class="c-action">{escape(item["action"])}</td>
 <td role="cell" class="c-cycle">{escape(item["cycle_text_ko"])}</td>
 <td role="cell" class="c-why">{escape(item["why_ko"])}</td>
-<td role="cell" class="c-src"><span class="label" aria-hidden="true">출처</span><ul>{source_links(item)}</ul></td>
 </tr>"""
 
 
 def room_section(title, anchor, items):
-    heads = "".join(f'<th scope="col" role="columnheader">{h}</th>' for h in ("품목", "할 일", "주기", "이유", "출처"))
+    heads = "".join(f'<th scope="col" role="columnheader">{h}</th>' for h in ("품목", "할 일", "주기", "이유"))
     rows = "\n".join(row(i) for i in items)
     return f"""<section class="room" id="{anchor}" aria-labelledby="{anchor}-h">
 <h2 id="{anchor}-h">{title}</h2>
 <table role="table">
 <caption class="sr">{title} 교체·청소 주기</caption>
-<colgroup><col style="width:28%"><col style="width:8%"><col style="width:14%"><col style="width:30%"><col style="width:20%"></colgroup>
+<colgroup><col style="width:32%"><col style="width:10%"><col style="width:18%"><col style="width:40%"></colgroup>
 <thead role="rowgroup"><tr role="row">{heads}</tr></thead>
 <tbody role="rowgroup">
 {rows}
@@ -185,10 +158,6 @@ thead th{font-size:12px;color:var(--ink2);background:var(--paper2)}
 .name{display:block;font-size:16px;font-weight:800}
 .variance{display:block;margin-top:6px;font-size:12.5px;font-weight:400;color:var(--ink2)}
 .c-cycle{font-weight:800;color:var(--green-text)}
-.c-src ul{list-style:none;padding:0}
-.c-src li{margin-bottom:6px}
-.c-src a{color:var(--green-text);text-underline-offset:.2em}
-.c-src .label{display:none}
 @media (max-width:860px){
   .buckets{grid-template-columns:repeat(2,1fr)}
   table,tbody,tr,th,td{display:block}
@@ -197,14 +166,9 @@ thead th{font-size:12px;color:var(--ink2);background:var(--paper2)}
   thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   tr{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;background:var(--paper);border:1.5px dashed var(--rule-dash);border-radius:16px;padding:16px;margin-bottom:12px}
   th,td{border:0;padding:0}
-  .c-name,.c-why,.c-src{width:100%}
+  .c-name,.c-why{width:100%}
   .c-action,.c-cycle{margin-top:10px;padding:3px 12px;border-radius:99px;background:var(--paper2);border:1px solid var(--rule)}
   .c-why{margin-top:10px}
-  .c-src{margin-top:10px;padding-top:10px;border-top:1px dashed var(--rule-dash);display:flex;gap:10px;align-items:baseline}
-  .c-src .label{display:inline;flex:none;font-size:12px;color:var(--ink2)}
-  .c-src ul{display:flex;flex-wrap:wrap;column-gap:14px;min-width:0}
-  .c-src li{margin:0}
-  .c-src a{display:inline-block;padding:4px 0}
 }
 @media (max-width:420px){.buckets{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.store-badge{transition:none}}
@@ -266,7 +230,7 @@ def render():
 <header class="hero">
   <div class="wrap">
     <h1>우리 집 교체·청소 주기 총정리</h1>
-    <p class="sub">칫솔·수세미·필터처럼 때가 되면 바꾸거나 닦아야 하는 것들의 주기를 출처와 함께 정리했어요. 일반적인 기준이며 제품 설명서와 사용 환경에 따라 달라집니다.</p>
+    <p class="sub">칫솔·수세미·필터처럼 때가 되면 바꾸거나 닦아야 하는 것들의 주기를 정리했어요. 일반적인 기준이며 제품 설명서와 사용 환경에 따라 달라집니다.</p>
     {cta("")}
   </div>
 </header>
@@ -299,7 +263,7 @@ def render():
       <a href="/legal/terms/">이용약관</a>
     </div>
     <div>© 2026 kkiruk studio</div>
-    <p style="width:100%">출처는 각 항목의 링크를 참고하세요. 기준은 {year}년 {int(month)}월에 확인했습니다.</p>
+    <p style="width:100%">기준은 {year}년 {int(month)}월에 확인했습니다.</p>
   </div>
 </footer>
 </body>
