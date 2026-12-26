@@ -127,7 +127,7 @@ def render(key):
   <div class="hero-grid">
     <div>
       <div class="bigword" id="word" aria-live="off">{loc['levels'][2]}</div>
-      <p class="compare">{loc['compare']}</p>
+      <h1 class="compare">{loc['compare']}</h1>
       <p class="sub">{loc['sub']}</p>
       <div class="cta">{button}<span class="note">{loc['note']}</span></div>
     </div>

@@ -127,7 +127,7 @@ def main():
         if css not in html:
             html = html.replace('</head>', css + '\n</head>', 1)
         save(p, html)
-    for filename in ('gen_home_jsonld.py', 'gen_page_jsonld.py', 'gen_social_meta.py', 'gen_sitemap.py', 'gen_llms.py'):
+    for filename in ('gen_home_jsonld.py', 'gen_page_jsonld.py', 'gen_faq_jsonld.py', 'gen_social_meta.py', 'gen_sitemap.py', 'gen_llms.py'):
         runpy.run_path(str(ROOT / 'gen' / filename), run_name='__main__')
     print(f'Product facts: {total} pages')
 
