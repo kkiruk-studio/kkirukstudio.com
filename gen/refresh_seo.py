@@ -35,6 +35,9 @@ SUMMARIES = {
  'everykeep': ('everykeep', '필터 교체, 청소 주기, 보증기간, 자동차 소모품 등 잊기 쉬운 살림·자동차 관리 일정을 기록하고 알림을 받는 앱입니다.', 'everykeep tracks home and car upkeep such as filter replacements, cleaning cycles, warranties and engine oil changes, and reminds you when it is due.'),
  'cuttogether': ('CutTogether', '사진 속 사람을 기기 안에서 오려내 한 장의 스크랩북 포스터로 모으는 사진 콜라주 앱입니다. 계정이나 사진 업로드가 필요하지 않습니다.', 'CutTogether cuts people out of photos on your device and gathers them into a scrapbook poster, without an account or photo uploads.'),
  'capbox': ('CapBox', '스크린샷을 한 장씩 넘기며 폴더로 정리하고, 필요 없는 건 휴지통으로 지우며, 사진 속 글자로 검색하는 iPhone 앱입니다. 모든 처리는 기기 안에서 이루어지며 무료이고 인앱결제가 없습니다.', 'CapBox is an iPhone app that sorts screenshots into folders one swipe at a time, clears the ones you do not need to the trash, and searches the text inside your photos. Everything runs on-device, it is free and has no in-app purchases.'),
+ 'stationlog': ('Stationlog', '영국(그레이트브리튼·북아일랜드) 철도역 방문과 탑승 노선을 지도와 스탬프북에 기록하는 철도 여행 앱입니다.', 'Stationlog records the railway stations you have visited and the lines you have ridden across Great Britain and Northern Ireland, using a map and stamp book.'),
+ 'bahnlog': ('Bahnlog', '독일 철도역 방문과 탑승 노선을 지도와 스탬프북에 기록하는 철도 여행 앱입니다.', 'Bahnlog records the railway stations you have visited and the lines you have ridden across Germany, using a map and stamp book.'),
+ 'china-rail-log': ('铁迹', '중국 고속철도·일반철도 역 방문과 탑승 노선을 지도와 스탬프북에 기록하는 철도 여행 앱입니다.', 'China Rail Log records the stations you have visited and the high-speed and conventional lines you have ridden across China, using a map and stamp book.'),
 }
 LABELS = {
  'ko': ('앱 안내', '지원 환경', '공식 다운로드', '제작'),
@@ -75,9 +78,10 @@ def main():
             lang = re.search(r'<html[^>]*lang="([^"]+)"', html, re.I)[1].lower()
             labels = LABELS.get(lang, LABELS.get(lang.split('-')[0], LABELS['en']))
             desc = unescape(app.get('description', ''))
-            if lang in ('ko', 'en'):
+            base = lang.split('-')[0]  # en-GB 도 영어 요약
+            if base in ('ko', 'en'):
                 name, ko, en = SUMMARIES[slug]
-                desc = name + ' — ' + ko if lang == 'ko' else en
+                desc = name + ' — ' + ko if base == 'ko' else en
             stores = [u for u in app.get('sameAs', []) if 'apps.apple.com/' in u or 'play.google.com/' in u]
             if not stores:
                 stores = [app['installUrl']]
@@ -123,7 +127,7 @@ def main():
         if css not in html:
             html = html.replace('</head>', css + '\n</head>', 1)
         save(p, html)
-    for filename in ('gen_home_jsonld.py', 'gen_page_jsonld.py', 'gen_sitemap.py'):
+    for filename in ('gen_home_jsonld.py', 'gen_page_jsonld.py', 'gen_social_meta.py', 'gen_sitemap.py', 'gen_llms.py'):
         runpy.run_path(str(ROOT / 'gen' / filename), run_name='__main__')
     print(f'Product facts: {total} pages')
 

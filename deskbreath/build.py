@@ -33,6 +33,7 @@ LANG_LABELS = [
 DETECT_JS = """<script>
 (function(){
   try {
+    if(/bot|crawl|spider|slurp|yeti|preview|lighthouse|headless/i.test(navigator.userAgent)) return;
     var pref = localStorage.getItem("db_lang");
     if (!pref) {
       var langs = navigator.languages || [navigator.language || ""];

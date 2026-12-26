@@ -48,6 +48,9 @@ APPS = {
     "everykeep":      ("6781988992", "com.app.kkiruk.everykeep", "UtilitiesApplication"),
     "cuttogether":    ("6802893677", "com.app.kkiruk.cuttogether", "MultimediaApplication"),
     "capbox":         ("6816986062", None, "UtilitiesApplication"),
+    "stationlog":     ("6850967941", None, "TravelApplication"),
+    "bahnlog":        ("6850967964", None, "TravelApplication"),
+    "china-rail-log": ("6850561909", None, "TravelApplication"),
 }
 
 SITE = "https://www.kkirukstudio.com/"
@@ -82,6 +85,9 @@ def build(html, ios_id, play_id, category):
         return None
     # "everykeep — 소모품 교체·관리 알림" → 앱 이름만
     name = re.split(r"\s+[—–|:]\s+", title)[0].strip()
+    # 철도 3앱 제목은 "Stationlog: …" · "铁迹 - …｜…" 형식이라 브랜드만 자른다
+    if ios_id in ("6850967941", "6850967964", "6850561909"):
+        name = re.split(r":\s+|\s+-\s+|｜", title)[0].strip()
     stores = [f"https://apps.apple.com/app/id{ios_id}"]
     os_list = ["iOS"]
     if ios_id == "6764329223":

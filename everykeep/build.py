@@ -287,6 +287,7 @@ REDIRECT_SCRIPT = """<script>
 /* Auto-detect browser language on first visit (root/en only). Respects a prior manual choice. */
 (function(){
   try{
+    if(/bot|crawl|spider|slurp|yeti|preview|lighthouse|headless/i.test(navigator.userAgent)) return;
     if(localStorage.getItem('ek_lang')) return;            // already chose/auto-routed before
     var n=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();
     var hans=n.indexOf('zh')===0&&(n.indexOf('hans')>-1||/^zh-(cn|sg|my)/.test(n))&&n.indexOf('hant')<0;

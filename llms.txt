@@ -1,0 +1,48 @@
+# kkiruk studio
+
+> kkiruk studio is an independent, one-person app and game studio in Seoul. Its products include Than Yesterday for weather comparisons, Talk Memo for Apple Watch voice notes, Pinclip for video bookmarks, and Cats are Cute. Founded in 2016. Contact: kkirukstudio.help@gmail.com
+
+Each app page has an "About this app" section near the bottom with its platforms and official download links. Pages are available in several languages, including Korean (ko), English (en), Japanese (ja), Simplified Chinese (zh-Hans) and Traditional Chinese (zh-Hant); not every app has every language.
+
+## Games
+
+- [Cats are Cute](https://www.kkirukstudio.com/cats-cute/): Cats are Cute is a relaxing idle game about collecting hand-drawn cats and building their village. — App Store: https://apps.apple.com/app/id1395888987, Google Play: https://play.google.com/store/apps/details?id=com.game.kkiruk.myadorablecats
+- [Cats are Cute: Pop Time!](https://www.kkirukstudio.com/cats-pop/): Cats are Cute: Pop Time! is a puzzle game where matching cats merge into bigger cats. — App Store: https://apps.apple.com/app/id1556403381, Google Play: https://play.google.com/store/apps/details?id=com.game.kkiruk.catsarepop
+- [Palette 2048](https://www.kkirukstudio.com/palette2048/index.html): Palette 2048 is a puzzle game that replaces numbers with colors inspired by works of art. — App Store: https://apps.apple.com/app/id6767449110, Google Play: https://play.google.com/store/apps/details?id=com.game.kkiruk.palette2048
+- [Quote 2048](https://www.kkirukstudio.com/quote2048/): Quote 2048 combines the 2048 tile puzzle with collecting quotations and author collections. — App Store: https://apps.apple.com/app/id6788598686, Google Play: https://play.google.com/store/apps/details?id=com.game.kkiruk.quote2048
+
+## Apps
+
+- [Than Yesterday](https://www.kkirukstudio.com/thanyesterday/): Than Yesterday compares today’s weather with yesterday’s to help you understand the change. — App Store: https://apps.apple.com/app/id6761168631
+- [Pinclip](https://www.kkirukstudio.com/pinclip/): Pinclip saves video links from services such as Instagram Reels and YouTube Shorts in one place, organized into folders. — App Store: https://apps.apple.com/app/id6761982511, Google Play: https://play.google.com/store/apps/details?id=com.app.kkiruk.pinclip
+- [Sidefeed](https://www.kkirukstudio.com/sidefeed/): Sidefeed helps creators research popular YouTube videos and rising trends across countries. — App Store: https://apps.apple.com/app/id6762836653
+- [Talk Memo](https://www.kkirukstudio.com/talkmemo/): Talk Memo captures spoken ideas on Apple Watch and turns them into text on iPhone, with Notion and Obsidian integrations. — App Store: https://apps.apple.com/app/id6764329223
+- [Honest Camera](https://www.kkirukstudio.com/honestcamera/): Honest Camera is a simple camera for young children, with one large yellow shutter button and photos saved directly to the Photos app. — App Store: https://apps.apple.com/app/id6766827649, Google Play: https://play.google.com/store/apps/details?id=com.app.kkiruk.honestcamera
+- [Local Link](https://www.kkirukstudio.com/locallink/): Local Link converts place names into local-script search terms and opens them in local map apps. — App Store: https://apps.apple.com/app/id6767477190, Google Play: https://play.google.com/store/apps/details?id=com.app.kkiruk.findlocal
+- [RunNote](https://www.kkirukstudio.com/runnote/en/): RunNote adds notes and how you felt to Apple Watch running records, with AI coaching after your run. — App Store: https://apps.apple.com/app/id6787010935
+- [DeskBreath](https://www.kkirukstudio.com/deskbreath/): DeskBreath helps you take breathing and stretching breaks at your desk on iPhone, Mac and Android. — App Store: https://apps.apple.com/app/id6786591689, Google Play: https://play.google.com/store/apps/details?id=com.app.kkiruk.deskbreath
+- [Salary Charm](https://www.kkirukstudio.com/salarycharm/): Salary Charm offers playful charms and encouragement for everyday working life. — App Store: https://apps.apple.com/app/id6785930647, Google Play: https://play.google.com/store/apps/details?id=com.app.kkiruk.salarycharm
+- [NewsMaker](https://www.kkirukstudio.com/newsmaker/): NewsMaker turns a headline into a shareable breaking-news meme with themes and fonts. — App Store: https://apps.apple.com/app/id6787015246, Google Play: https://play.google.com/store/apps/details?id=com.app.kkiruk.anygoodnews
+- [everykeep](https://www.kkirukstudio.com/everykeep/): everykeep tracks home and car upkeep such as filter replacements, cleaning cycles, warranties and engine oil changes, and reminds you when it is due. — App Store: https://apps.apple.com/app/id6781988992, Google Play: https://play.google.com/store/apps/details?id=com.app.kkiruk.everykeep
+- [CutTogether](https://www.kkirukstudio.com/cuttogether/): CutTogether cuts people out of photos on your device and gathers them into a scrapbook poster, without an account or photo uploads. — App Store: https://apps.apple.com/app/id6802893677, Google Play: https://play.google.com/store/apps/details?id=com.app.kkiruk.cuttogether
+- [CapBox](https://www.kkirukstudio.com/capbox/): CapBox is an iPhone app that sorts screenshots into folders one swipe at a time, clears the ones you do not need to the trash, and searches the text inside your photos. Everything runs on-device, it is free and has no in-app purchases. — App Store: https://apps.apple.com/app/id6816986062
+
+## Rail trip log apps
+
+- [Tetsulog](https://www.kkirukstudio.com/tetsulog/en/): Tetsulog records visits to Japanese railway stations and tracks the lines you have ridden on a map. — App Store: https://apps.apple.com/app/id6787012765
+- [Raillog](https://www.kkirukstudio.com/raillog/en/): Raillog records visits to Korean railway stations and the lines you have ridden, using a map and stamp book. — App Store: https://apps.apple.com/app/id6794330967
+- [NYC Subway Log](https://www.kkirukstudio.com/nyc-subway-log/): NYC Subway Log tracks the New York subway stations you have visited and the lines you have ridden. — App Store: https://apps.apple.com/app/id6795853224
+- [Taiwan Rail Log](https://www.kkirukstudio.com/taiwan-rail-log/en/): Taiwan Rail Log records the stations you have visited and the lines you have ridden across Taiwan Railway, High Speed Rail, the MRT systems and the Alishan Forest Railway, on a map and stamp book. — App Store: https://apps.apple.com/app/id6816993501
+- [Stationlog](https://www.kkirukstudio.com/stationlog/): Stationlog records the railway stations you have visited and the lines you have ridden across Great Britain and Northern Ireland, using a map and stamp book. — App Store: https://apps.apple.com/app/id6850967941
+- [Bahnlog](https://www.kkirukstudio.com/bahnlog/en/): Bahnlog records the railway stations you have visited and the lines you have ridden across Germany, using a map and stamp book. — App Store: https://apps.apple.com/app/id6850967964
+- [China Rail Log](https://www.kkirukstudio.com/china-rail-log/en/): China Rail Log records the stations you have visited and the high-speed and conventional lines you have ridden across China, using a map and stamp book. — App Store: https://apps.apple.com/app/id6850561909
+
+## Studio
+
+- [kkiruk studio home (English)](https://www.kkirukstudio.com/en.html)
+- [kkiruk studio home (Korean)](https://www.kkirukstudio.com/)
+- [kkiruk studio home (Japanese)](https://www.kkirukstudio.com/ja.html)
+- [kkiruk studio home (Simplified Chinese)](https://www.kkirukstudio.com/zh-hans.html)
+- [kkiruk studio home (Traditional Chinese)](https://www.kkirukstudio.com/zh-hant.html)
+- [10 years](https://www.kkirukstudio.com/10years/en.html): 10 Years of kkiruk studio (2016–2026) — kkiruk studio
+- [Sitemap](https://www.kkirukstudio.com/sitemap.xml)

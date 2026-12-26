@@ -268,8 +268,9 @@ FONT_FACE = {
 def hreflang_block():
     lines = []
     for code, fname in HREFLANGS:
-        lines.append(f'<link rel="alternate" hreflang="{code}" href="{BASE_URL}{fname}">')
-    lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}index.html">')
+        href = BASE_URL if fname == "index.html" else BASE_URL + fname
+        lines.append(f'<link rel="alternate" hreflang="{code}" href="{href}">')
+    lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}">')
     return "\n".join(lines)
 
 

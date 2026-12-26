@@ -6,6 +6,7 @@
 <script>
 /* 기기 언어 자동 감지 — 수동 선택(localStorage.lang)이 있으면 그것을 우선 */
 (function(){try{
+  if(/bot|crawl|spider|slurp|yeti|preview|lighthouse|headless/i.test(navigator.userAgent)) return;
   var p=localStorage.getItem('lang');
   if(p!==null){ if(p&&p!=='/')location.replace(p); return; }
   var l=(navigator.language||'en').toLowerCase(), d=null;

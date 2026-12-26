@@ -210,7 +210,7 @@ TMPL='''<!DOCTYPE html>
 <meta property="og:description" content="{ogd}">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta property="og:image" content="icon.png">
+<meta property="og:image" content="https://www.kkirukstudio.com/palette2048/icon.png">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="style.css">
 <script src="/ga.js"></script>
