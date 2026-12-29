@@ -109,6 +109,7 @@ LOCALES = {
             ["사진 · 보증", "사진 첨부, 보증·정품 등록일 저장, 영수증도 나중에 바로."],
         ],
         "final_h2": "다음 교체일을 미리 등록해 두세요.", "final_lede": "iPhone, iPad, Android 모두 무료.",
+        "cycle_link": "칫솔부터 에어컨 필터까지, 교체·청소 주기 총정리 보기 →",
         "f_contact": "문의", "f_privacy": "개인정보 처리방침", "f_terms": "이용약관",
     },
     "ja": {
@@ -355,6 +356,8 @@ def render(key):
     feats = "".join(f'<div class="feat"><h3>{h}</h3><p>{p}</p></div>' for h, p in loc["feats"])
     pairs_json = json.dumps(loc["pairs"], ensure_ascii=False)
     canonical = f"{BASE_URL}{loc['dir']}"
+    # 주기 총정리 페이지는 한국어판만 있다 — 키가 없는 로케일은 빈 출력.
+    cycle_link = f'\n    <p class="lede" style="margin-top:36px"><a href="cycle/">{loc["cycle_link"]}</a></p>' if "cycle_link" in loc else ""
 
     html = f"""<!doctype html>
 <html lang="{loc['lang']}">
@@ -471,7 +474,7 @@ def render(key):
   <div class="wrap">
     <div class="kicker"><span>{loc['feat_kicker']}</span><span class="rule"></span><span class="num">{loc['feat_num']}</span></div>
     <h2>{loc['feat_h2']}</h2>
-    <div class="grid6">{feats}</div>
+    <div class="grid6">{feats}</div>{cycle_link}
   </div>
 </section>
 
