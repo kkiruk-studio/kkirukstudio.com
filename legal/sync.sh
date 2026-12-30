@@ -14,4 +14,17 @@ cp "$SRC/privacy-policy-app/index.html" "$HERE/privacy/index.html"
 sed -i '' 's|https://kkiruk-studio.github.io/privacy-policy-app/|/legal/privacy/|g' "$HERE/terms/index.html"
 sed -i '' 's|https://kkiruk-studio.github.io/terms-of-service-app/|/legal/terms/|g' "$HERE/privacy/index.html"
 
+# 검색용 태그는 사본에만 둔다(canonical 이 도메인 주소라 원본에는 넣지 않음). cp 로 지워지므로 다시 넣는다
+add_seo() {
+  file="$1"; desc="$2"; url="$3"
+  grep -q 'rel="canonical"' "$file" && return 0
+  awk -v d="<meta name=\"description\" content=\"$desc\">" \
+      -v c="<link rel=\"canonical\" href=\"$url\">" \
+      '{ print } !done && /<\/title>/ { print d; print c; done = 1 } END { exit !done }' \
+      "$file" > "$file.tmp" || { rm -f "$file.tmp"; echo "<title> 줄 없음: $file" >&2; exit 1; }
+  mv "$file.tmp" "$file"
+}
+add_seo "$HERE/terms/index.html" "Terms of Service for kkiruk studio apps and games." "https://www.kkirukstudio.com/legal/terms/"
+add_seo "$HERE/privacy/index.html" "Privacy Policy for kkiruk studio apps and games." "https://www.kkirukstudio.com/legal/privacy/"
+
 echo "synced from $SRC"
